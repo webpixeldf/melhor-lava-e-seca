@@ -7,7 +7,7 @@ tags: ["como funciona uma lava e seca", "lavagem", "secagem", "condensação"]
 author: "Marcelo França"
 keywords: ["como funciona uma lava e seca", "lavagem", "secagem", "condensação", "Heat Pump", "centrifugação"]
 image: "/images/blog/como-funciona-uma-lava-e-seca.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Uma lava e seca funciona como uma máquina 2 em 1: ela lava a roupa como uma lavadora comum e, na sequência, seca o mesmo tambor, sem precisar transferir nada.
@@ -105,7 +105,7 @@ Quando você amassa tudo lá dentro, a lavagem sai manchada e a secagem termina 
 
 ### Sabão demais é tão ruim quanto de menos
 
-Já vi muita gente achando que espuma em excesso é sinônimo de limpeza profunda. Na real, é o oposto: o excesso de sabão forma camada que prende a sujeira na fibra, principalmente na secagem. A roupa sai com cheiro de produto e aquela textura áspera.
+Muita gente acha que espuma em excesso é sinônimo de limpeza profunda. Na real, é o oposto: o excesso de sabão forma camada que prende a sujeira na fibra, principalmente na secagem. A roupa sai com cheiro de produto e aquela textura áspera.
 
 Além disso, a espuma em excesso confunde os sensores de umidade. A máquina entende que ainda tem água sobrando e prolonga o ciclo, gastando mais energia do que precisava. Segue a dosagem da embalagem e, na dúvida, usa um pouco menos.
 

@@ -7,7 +7,7 @@ tags: ["erro tcl lava e seca lg", "código TCL", "limpeza do tambor", "ciclo de 
 author: "Marcelo França"
 keywords: ["erro tcl lava e seca lg", "código TCL", "limpeza do tambor", "ciclo de limpeza", "higienização do tambor", "manutenção preventiva"]
 image: "/images/blog/erro-tcl-lava-e-seca-lg.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Lavar roupa e descobrir a máquina travada no meio do ciclo é um dos piores sustos domésticos. Além do tempo perdido, vem a preocupação com a roupa que estraga, o gasto com um técnico desnecessário e a correria para achar uma lavanderia de última hora. A boa notícia?
@@ -82,7 +82,7 @@ Se depois de tudo isso o código continuar voltando, aí sim o problema é físi
 
 ## O que não dá pra resolver em casa
 
-Tem uma linha clara entre o que eu te ensinei acima e o que exige mão de obra especializada. Se você seguiu o passo a passo, conferiu o excesso de espuma, reequilibrou a carga e o código ainda insiste em aparecer, pare de tentar.
+Há uma linha clara entre o que foi explicado acima e o que exige mão de obra especializada. Se você seguiu o passo a passo, conferiu o excesso de espuma, reequilibrou a carga e o código ainda insiste em aparecer, pare de tentar.
 
 Insistir em ciclos com o motor apresentando falha de comunicação pode danificar a placa eletrônica, e aí o conserto fica bem mais caro do que seria no começo. Esse tipo de lavadora tem componentes sensíveis, e um técnico com ferramenta de diagnóstico adequada vai identificar rapidamente se o problema é na escova do motor, no sensor de velocidade ou na própria placa.
 

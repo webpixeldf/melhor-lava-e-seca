@@ -7,7 +7,7 @@ tags: ["pes para maquina lava e seca", "base antivibração", "pés niveladores"
 author: "Marcelo França"
 keywords: ["pes para maquina lava e seca", "base antivibração", "pés niveladores", "calço de borracha", "vibração", "nivelamento"]
 image: "/images/blog/pes-para-maquina-lava-e-seca.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 A máquina lava e seca começou a tremer na centrífuga, fazendo aquele barulho de trator, e você já pensou: será que ela vai pular da lavanderia? A culpa quase nunca é do eletrodoméstico em si, na maioria das vezes, o problema está nos pés para máquina lava e seca, que saíram do lugar ou perderam a função de amortecer.
@@ -86,7 +86,7 @@ E um detalhe que pouca gente nota: máquina instalada sobre piso desnivelado em 
 
 A cena se repete: a máquina treme, e o "jeitinho" aparece. Pedaco de EVA, tapete de banheiro, papelao dobrado. Parece inofensivo, mas na prática vira uma cama elastica. Em vez de absorver a vibração, o material mole deixa o aparelho dançar em cima dele.
 
-O resultado? Mais barulho, mais desgaste e risco de a lava e seca andar pelo lavandario até arrebentar a mangueira de saida. Já vi caso de máquina que desligou sozinha porque o próprio movimento desconectou a tomada.
+O resultado? Mais barulho, mais desgaste e risco de a lava e seca andar pelo lavandario até arrebentar a mangueira de saida. Há casos de máquina que desligou sozinha porque o próprio movimento desconectou a tomada.
 
 Outra furada clássica: colocar calco de borracha so na frente ou so atras. A máquina precisa de apoio uniforme nos quatro pontos. Se você levanta so um lado, o tambor gira torto, o desbalanceamento aumenta e o motor trabalha forçado. Nivelamento não e enfeite, e mecanica.
 

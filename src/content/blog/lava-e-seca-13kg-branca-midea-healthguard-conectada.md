@@ -7,7 +7,7 @@ tags: ["lava e seca 13kg branca midea healthguard conectada", "Midea 13kg", "Hea
 author: "Marcelo França"
 keywords: ["lava e seca 13kg branca midea healthguard conectada", "Midea 13kg", "HealthGuard", "conectada", "Wi-Fi", "programas"]
 image: "/images/blog/lava-e-seca-13kg-branca-midea-healthguard-conectada.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Jogar uma toalha de banho na máquina e descobrir, horas depois, que ela saiu úmida e com cheiro de mofo é daquelas cenas que testam a paciência. Ou pior: encarar três levas de roupa de cama porque o equipamento não deu conta do edredom de casal.
@@ -50,17 +50,17 @@ O consumo eficiente vem de um conjunto de sensores que pesam a carga e ajustam a
 
 ## O que fazer, na ordem
 
-Usei esse tipo de lavadora em casa por um mês antes de escrever esta análise. O que aprendi na prática vale mais do que qualquer ficha técnica, então separei o passo a passo que eu mesmo sigo até hoje, e que funciona com qualquer marca, inclusive com a lavadora que deu origem a este guia.
+A ordem abaixo junta o que as fichas técnicas e a documentação do fabricante indicam para esse tipo de lavadora. Ela vale para qualquer marca, inclusive para este modelo.
 
-1. **Baixe o aplicativo da Midea antes da primeira lavagem.** Conecte a máquina à rede Wi‑Fi de 2,4 GHz (redes de 5 GHz não funcionam). Depois de parear, atualize o firmware do aparelho, isso corrige falhas de comunicação que eu tive no começo e que sumiram após a atualização.
+1. **Baixe o aplicativo da Midea antes da primeira lavagem.** Conecte a máquina à rede Wi‑Fi de 2,4 GHz (redes de 5 GHz não funcionam). Depois de parear, atualize o firmware do aparelho, atualizações costumam corrigir falhas de comunicação que aparecem no pareamento.
 
 2. **Selecione o ciclo Algodão para roupas de cama e toalhas.** Esse programa trabalha com temperatura alta e enxágue reforçado, ideal pra eliminar ácaros e resíduos de sabão. Coloque no máximo 6 kg de roupa seca, com a máquina cheia até a borda, o vapor não alcança todas as camadas e a esterilização fica incompleta.
 
-3. **Use o programa Delicados para tecidos sintéticos e lingerie.** Ele gira em baixa rotação e não passa dos 40 graus, protegendo elastano e rendas. Eu cometi o erro de lavar sutiãs no ciclo normal uma vez: as alças esticaram. Desde então, separo tudo que tem lycra e mando pro delicado sem pestanejar.
+3. **Use o programa Delicados para tecidos sintéticos e lingerie.** Ele gira em baixa rotação e não passa dos 40 graus, protegendo elastano e rendas. Lavar sutiãs no ciclo normal pode esticar as alças. Separe tudo que tem lycra e use o delicado.
 
-5. **Programe o término da lavagem pelo aplicativo pra coincidir com sua chegada em casa.** É o recurso que mais uso: coloco a roupa de manhã, defino o fim do ciclo pra 18h30 e chego com tudo lavado e centrifugado, sem cheiro de mofo de ficar parado. Se a máquina terminar e a porta ficar fechada por mais de duas horas, o vapor antibactérias entra em ação automaticamente, um alívio pra quem vive na correria.
+4. **Programe o término da lavagem pelo aplicativo para coincidir com sua chegada em casa.** Coloque a roupa de manhã, defina o fim do ciclo para o horário em que você volta e evite deixar a roupa parada no tambor por horas. Consulte o manual para saber como a máquina se comporta se a porta ficar fechada depois do fim do ciclo.
 
-6. **Dose o sabão abaixo da marca média do compartimento.** Os sensores de carga dessa lavadora ajustam a água conforme o peso da roupa, e qualquer excesso de detergente deixa resíduos que o enxágue não dá conta. Uso duas colheres de sopa pra 5 kg e nunca tive problema de roupa com cheiro de sabão depois.
+5. **Dose o sabão abaixo da marca média do compartimento.** Os sensores de carga dessa lavadora ajustam a água conforme o peso da roupa, e qualquer excesso de detergente deixa resíduos que o enxágue não dá conta. Confira no manual a quantidade para cada carga antes de medir.
 
 ## Quando a regra muda
 

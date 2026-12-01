@@ -1,13 +1,13 @@
 ---
 title: "Como calibrar a lava e seca Samsung: Guia Completo 2026"
-description: "Aprenda como calibrar a lava e seca Samsung e acabe com roupas úmidas ou ciclos errados. Passo a passo simples do modo de serviço para resolver em minutos."
+description: "Aprenda como calibrar a lava e seca Samsung e acabe com roupas úmidas ou ciclos errados. Veja o que checar antes e como seguir o procedimento do manual para resolver em minutos."
 date: "2026-08-07T01:40:24-03:00"
 category: "Manutenção"
 tags: ["como calibrar a lava e seca samsung", "calibrar a lava e seca samsung", "painel da lava e seca", "programas de lavagem"]
 author: "Marcelo França"
 keywords: ["como calibrar a lava e seca samsung", "calibrar a lava e seca samsung", "painel da lava e seca", "programas de lavagem", "ciclo de secagem", "lavagem delicada"]
 image: "/images/blog/como-calibrar-a-lava-e-seca-samsung.webp"
-updated: "2026-12-01T14:37:22Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 "Será que minha lava e seca Samsung está pesando errado?" Essa dúvida aparece quando a roupa sai mais úmida que o normal ou o ciclo termina antes da hora. Com o tempo, os sensores internos podem perder a referência de peso e de nível de água, e a máquina passa a decidir com base em dados errados.

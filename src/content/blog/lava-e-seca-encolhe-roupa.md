@@ -7,7 +7,7 @@ tags: ["lava e seca encolhe roupa", "roupa encolhe na secagem", "como evitar enc
 author: "Marcelo França"
 keywords: ["lava e seca encolhe roupa", "roupa encolhe na secagem", "como evitar encolher roupas", "tecidos delicados", "temperatura de secagem", "programa delicado"]
 image: "/images/blog/lava-e-seca-encolhe-roupa.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Tem coisa mais frustrante do que tirar aquela blusa nova da máquina e descobrir que ela servia em você e agora serve na sua prima de 12 anos? A gente economiza, pesquisa, escolhe o tecido certo, e um ciclo errado leva tudo por água abaixo. Fora o tempo perdido tentando “esticar” a peça do jeito que dá, quase sempre sem sucesso.
@@ -84,7 +84,7 @@ Duas levas moderadas encolhem menos que uma carga no limite. Edredom de casal, a
 
 ### O erro do ciclo turbo
 
-Eu entendo a tentação: apertar o botão do ciclo rápido porque está atrasado e precisa daquela roupa pra ontem. Só que o modo turbo combina temperatura alta com tambor girando em velocidade máxima, exatamente a receita pra danificar a fibra. O resultado é aquela camisa que chega ao corpo dois números menor.
+A tentação é comum: apertar o botão do ciclo rápido porque está atrasado e precisa daquela roupa pra ontem. Só que o modo turbo combina temperatura alta com tambor girando em velocidade máxima, exatamente a receita pra danificar a fibra. O resultado é aquela camisa que chega ao corpo dois números menor.
 
 E tem outro detalhe: encher a máquina até o limite achando que economiza tempo. O tambor lotado não deixa a roupa circular direito, e a máquina compensa com mais calor e mais atrito. Duas levas com o tambor pela metade fazem menos estrago que uma única carga estufada.
 
@@ -106,7 +106,7 @@ E o pior erro de todos: achar que um pouco mais de amaciante protege a roupa do 
 
 ### Precisa lavar roupa nova antes de usar na secagem?
 
-Sim, e faz diferença. Roupa nova costuma ter excesso de tinta e produtos químicos. Uma lavagem inicial ajuda a fixar a cor e deixa o tecido mais estável antes do primeiro contato com o calor. Eu sempre separo as peças novas e lavo sozinhas, em ciclo frio, antes de misturar com o resto.
+Sim, e faz diferença. Roupa nova costuma ter excesso de tinta e produtos químicos. Uma lavagem inicial ajuda a fixar a cor e deixa o tecido mais estável antes do primeiro contato com o calor. Vale separar as peças novas e lavá-las sozinhas, em ciclo frio, antes de misturar com o resto.
 
 ### Por que o algodão é o tecido que mais encolhe?
 

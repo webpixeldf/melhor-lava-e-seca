@@ -7,7 +7,7 @@ tags: ["lava e seca separadas", "capacidade", "consumo de energia", "inverter"]
 author: "Marcelo França"
 keywords: ["lava e seca separadas", "capacidade", "consumo de energia", "inverter", "programas de lavagem", "ciclo de secagem"]
 image: "/images/blog/lava-e-seca-separadas.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Será que compensa ter lava e seca separadas, ou é melhor um aparelho que faz tudo? Essa dúvida aparece quando a máquina atual começa a dar defeito, ou quando a gente muda de casa e percebe que o espaço do tanque virou um coringa.
@@ -50,7 +50,7 @@ Na prática, é menos uma coisa pra dar manutenção complexa, porque cada siste
 
 ## O que fazer, na ordem
 
-Montar um sistema com máquinas separadas exige mais do que só comprar os dois equipamentos. A ordem das decisões muda tudo: do local de instalação até o momento de apertar o botão de início. Siga este passo a passo que eu uso quando ajudo alguém a montar a lavanderia dos sonhos.
+Montar um sistema com máquinas separadas exige mais do que só comprar os dois equipamentos. A ordem das decisões muda tudo: do local de instalação até o momento de apertar o botão de início. Siga este passo a passo para montar a lavanderia.
 
 1. **Meça o espaço antes de pensar em modelo.** Com uma fita métrica, anote largura, profundidade e altura do vão onde as máquinas vão ficar. A maioria das lavadoras e secadoras tem cerca de 60 cm de largura, mas a profundidade varia bastante, alguns modelos passam de 70 cm. Depois de medir, some uns 5 cm de folga em cada lado para ventilação e para conseguir puxar o equipamento na hora da manutenção.
 

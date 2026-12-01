@@ -7,7 +7,7 @@ tags: ["lava e seca não centrifuga", "roupa encharcada", "bomba de drenagem", "
 author: "Marcelo França"
 keywords: ["lava e seca não centrifuga", "roupa encharcada", "bomba de drenagem", "filtro entupido", "excesso de carga", "balanceamento"]
 image: "/images/blog/lava-e-seca-nao-centrifuga.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Tem gente que jura que máquina que lava e seca não centrifuga é defeito de fábrica. Na maioria dos casos, não é bem assim.
@@ -58,7 +58,7 @@ Roupas com manchas de graxa ou fiapos grudados indicam que o filtro não está c
 
 ## Lava e seca não centrifuga: como resolver passo a passo
 
-Antes de sair desmontando qualquer coisa, vai na ordem que eu te passar. Noventa por cento dos casos se resolve nos três primeiros passos, sem precisar abrir a máquina.
+Antes de desmontar qualquer coisa, siga a ordem abaixo. Noventa por cento dos casos se resolve nos três primeiros passos, sem precisar abrir a máquina.
 
 ### Comece pelo mais simples
 
@@ -84,7 +84,7 @@ Tem um limite claro entre o que você resolve com um pano e uma chave de fenda e
 
 ### ### Quando a insistência vira prejuízo
 
-Continuar forçando ciclos com a máquina nesse estado pode queimar componentes que ainda estavam bons. Já vi gente transformar um reparo simples de R$ 200 em troca de motor inteiro por pura teimosia.
+Continuar forçando ciclos com a máquina nesse estado pode queimar componentes que ainda estavam bons. Há quem transforme um reparo simples de R$ 200 em troca de motor inteiro por pura teimosia.
 
 Se a lava e seca não centrifuga nem no modo manual e você ouve um zumbido abafado, é sinal de motor travado ou capacitor morto. Chame a assistência técnica, e peça orçamento antes de autorizar qualquer serviço.
 
@@ -116,7 +116,7 @@ Não. Edredom de casal, por exemplo, vira uma bola pesada que desequilibra tudo.
 
 Dá pra passar de uma década com manutenção básica em dia. O que derruba o aparelho antes do tempo é filtro entupido e excesso de carga, não o uso normal. Trate bem que ela responde.
 
-### O técnico demora, o que eu faço nesse meio tempo?
+### O técnico demora. O que fazer nesse meio tempo?
 
 Use lavanderias ou lave à mão o essencial. Forçar ciclos com defeito ativo só aumenta o prejuízo, a peça quebrada pode danificar outras que estavam boas.
 

@@ -7,7 +7,7 @@ tags: ["armário para embutir lava e seca", "nicho", "marcenaria", "medidas"]
 author: "Marcelo França"
 keywords: ["armário para embutir lava e seca", "nicho", "marcenaria", "medidas", "ventilação", "lavanderia planejada"]
 image: "/images/blog/armario-para-embutir-lava-e-seca.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Parece simples: é só comprar a máquina lava e seca, medir o espaço e encaixar um armário em volta. Mas na prática, embutir esse eletrodoméstico exige planejamento que vai muito além da fita métrica.
@@ -36,7 +36,7 @@ A instalação elétrica e hidráulica deve ficar acessível, com registro fáci
 
 ## Por que isso acontece
 
-A culpa quase nunca é da máquina, é do projeto do móvel. Quando a lava e seca trava no meio do ciclo e o painel pisca um erro qualquer, a primeira coisa que eu olho é a ventilação do nicho. O calor gerado na secagem precisa sair de algum lugar.
+A culpa quase nunca é da máquina, é do projeto do móvel. Quando a lava e seca trava no meio do ciclo e o painel pisca um erro qualquer, a primeira verificação é a ventilação do nicho. O calor gerado na secagem precisa sair de algum lugar.
 
 Se o armário é fechado demais, o ar quente fica circulando ali dentro, a temperatura sobe e os sensores internos entendem que tem algo errado. Aí a máquina para sozinha, como proteção.
 
@@ -66,7 +66,7 @@ Antes de chamar o marceneiro, vale percorrer essa lista com a ficha técnica da 
 
 3. **Escolha entre portas de correr ou painel de abrir.** Se o seu espaço é apertado, porta de correr resolve, mas ela esconde parte da abertura, então confira se a porta da máquina ainda abre por completo com o correr pela frente. Já o painel de abrir com dobradiça de 180 graus é o mais comum: ele encosta na lateral quando aberto e libera a frente do aparelho. Só reforça que a dobradiça aguenta o peso do painel de MDF.
 
-4. **Instale um fundo falso ventilado ou deixe o nicho aberto atrás.** Essa é a decisão que separa um projeto bem-feito de um que vai mofar. Se o móvel tiver fundo, ele precisa ser vazado ou ter pelo menos uns 8 cm de afastamento da parede. Eu prefiro orientar o cliente a deixar o fundo totalmente aberto mesmo, o rodapé do móvel segura a estrutura e o ar circula solto.
+4. **Instale um fundo falso ventilado ou deixe o nicho aberto atrás.** Essa é a decisão que separa um projeto bem-feito de um que vai mofar. Se o móvel tiver fundo, ele precisa ser vazado ou ter pelo menos uns 8 cm de afastamento da parede. O mais indicado é deixar o fundo totalmente aberto mesmo, o rodapé do móvel segura a estrutura e o ar circula solto.
 
 5. **Posicione a tomada e a entrada de água fora da área de serviço.** Nada de tomada dentro do nicho, atrás da máquina, onde você nunca mais alcança. Deixe um ponto de energia na lateral ou acima, com acesso fácil, e a torneira com registro do lado de fora do móvel. Isso facilita na hora de instalar, consertar ou desligar tudo pra limpar atrás do aparelho.
 

@@ -7,7 +7,7 @@ tags: ["como deixar roupa de molho na lava e seca lg", "pré-lavagem", "molho", 
 author: "Marcelo França"
 keywords: ["como deixar roupa de molho na lava e seca lg", "pré-lavagem", "molho", "programas LG", "AI DD", "ciclo delicado"]
 image: "/images/blog/como-deixar-roupa-de-molho-na-lava-e-seca-lg.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Aquele molho de roupa branca com água sanitária, ou a peça manchada que precisa ficar de remolho antes da lavagem… aí você abre o painel da sua lava e seca LG e não acha um botãozinho escrito “molho”. Dá um desespero, né? O recurso existe, só que ele está escondido dentro de outra função.
@@ -22,7 +22,7 @@ Antes de sair apertando botão, deixa eu te adiantar o que faz diferença. Não 
 
 ### Checklist antes de começar
 
-- A máquina precisa estar **nivelada e com a mangueira de água ligada** na torneira, parece obvio, mas já vi gente travando o ciclo por causa de torneira fechada.
+- A máquina precisa estar **nivelada e com a mangueira de água ligada** na torneira, parece obvio, mas torneira fechada é causa comum de ciclo travado.
 - **Acesso ao painel liberado**: confira se o visor responde ao toque e se o seletor de programas gira sem travar.
 - **Detergente líquido ou em po** para a etapa de pré-lavagem, além do sabão normal do ciclo principal. Nada de misturar produtos sem ler o rotulo.
 - **Espaço ao redor do equipamento** para abrir a porta e tirar as roupas molhadas sem tropecar em cesto ou balde.

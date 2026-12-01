@@ -7,7 +7,7 @@ tags: ["como deixar a roupa cheirosa na lava e seca", "amaciante", "sabão líqu
 author: "Marcelo França"
 keywords: ["como deixar a roupa cheirosa na lava e seca", "amaciante", "sabão líquido", "limpeza do tambor", "limpeza do dispenser", "secagem correta"]
 image: "/images/blog/como-deixar-a-roupa-cheirosa-na-lava-e-seca.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Parece simples: é só colocar o sabão, apertar um botão e pronto. Na prática, muita gente tira a roupa da lava e seca com aquele cheiro de pano úmido, mesmo tendo usado um produto de qualidade.
@@ -92,7 +92,7 @@ Lavar o cesto uma vez por mês faz mais diferença do que qualquer amaciante imp
 
 Depois de cada uso, deixo a porta entreaberta por algumas horas. A borracha da vedação seca e não dá chance pro mofo criar casa. O dispenser de sabão também merece uma olhada: tiro o compartimento e lavo na pia a cada quinze dias, porque produto acumulado ali fermenta e contamina a próxima leva.
 
-A dosagem é outro ponto que volta pra me assombrar. Enquanto eu usava copo medidor de sabão líquido, a roupa saía com aquele odor de produto mal enxaguado. Reduzi a quantidade pela metade e o problema sumiu, a máquina usa menos água que o tanque, então precisa de bem menos sabão.
+A dosagem é outro ponto que volta pra me assombrar. Quando a roupa sai com cheiro de produto mal enxaguado, o excesso de sabão costuma ser a causa. Reduzir a dosagem pela metade resolve na maioria dos casos, a máquina usa menos água que o tanque, então precisa de bem menos sabão.
 
 No fim do dia, é a secagem que decide tudo. Roupa deixada muito tempo dentro do tambor depois do ciclo pronto começa a desenvolver cheiro de úmido na hora. Tiro a carga assim que apita ou programo o término pra quando estou em casa.
 

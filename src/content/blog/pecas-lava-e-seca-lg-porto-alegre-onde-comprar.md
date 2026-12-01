@@ -7,7 +7,7 @@ tags: ["peças lava e seca lg porto alegre onde comprar", "capacidade", "consumo
 author: "Marcelo França"
 keywords: ["peças lava e seca lg porto alegre onde comprar", "capacidade", "consumo de energia", "programas de lavagem", "ciclo de secagem", "centrifugação"]
 image: "/images/blog/pecas-lava-e-seca-lg-porto-alegre-onde-comprar.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Trocar a borracha da porta ou a trava da lavadora em Porto Alegre sai caro quando a gente compra no lugar errado. Além do valor da peça, tem o tempo parado, a roupa acumulando e, em alguns casos, o risco de comprar uma peça incompatível que danifica o equipamento de vez.
@@ -70,7 +70,7 @@ O clima de Porto Alegre também entra na conta. Com a umidade alta do inverno, a
 
 A pressa e a maior inimiga do seu bolso. Aquela peça "compativel universal" de um site desconhecido parece uma pechincha, mas na prática pode danificar a placa eletrônica e transformar um reparo de R$ 200 em um prejuizo de R$ 1.
 
-500. Já vi gente que comprou a resistencia errada, instalou e queimou o sensor de temperatura junto. Consequencia? Uma peça barata destruiu duas que estavam funcionando.
+500. Há quem compre a resistência errada, instalou e queimou o sensor de temperatura junto. Consequencia? Uma peça barata destruiu duas que estavam funcionando.
 
 ### Ignorar o número de serie do aparelho
 

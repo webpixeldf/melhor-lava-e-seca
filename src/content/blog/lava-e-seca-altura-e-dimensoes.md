@@ -7,7 +7,7 @@ tags: ["lava e seca altura e dimensões", "largura", "profundidade", "altura"]
 author: "Marcelo França"
 keywords: ["lava e seca altura e dimensões", "largura", "profundidade", "altura", "espaço para instalação", "medidas da lava e seca"]
 image: "/images/blog/lava-e-seca-altura-e-dimensoes.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Muita gente acha que qualquer lava e seca serve em qualquer cantinho da casa. Basta medir a largura e a profundidade, empurrar pro lugar e pronto, mas não é bem assim que funciona.
@@ -77,7 +77,7 @@ Se a sua lavanderia é minúscula, meça também a folga da porta aberta. Uma m�
 
 A medida que o site anuncia quase nunca é a real. Os fabricantes informam a profundidade sem contar a tampa traseira, a válvula de água e o puxador. Quando você monta o registro e o esgoto, some fácil uns 5 ou 6 centímetros.
 
-Comprei um dia uma lava e seca que cabia "perfeitamente" no nicho, no papel. Na hora de encaixar, tive que devolver e pagar frete de retorno.
+Um erro comum é confiar só na medida do nicho no papel. Na hora de encaixar, a máquina pode não passar pela abertura, e a devolução custa frete.
 
 Então meça o vão e some a folga de mangueiras. Elas precisam de um raio de curvatura que muita gente ignora. Dobrar mangueira em ângulo reto trava o fluxo e a máquina acusa erro de drenagem.
 

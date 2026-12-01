@@ -7,7 +7,7 @@ tags: ["erro 1e lava e seca lg", "código 1E LG", "entrada de água", "válvula 
 author: "Marcelo França"
 keywords: ["erro 1e lava e seca lg", "código 1E LG", "entrada de água", "válvula de entrada", "pressão da água", "filtro da mangueira"]
 image: "/images/blog/erro-1e-lava-e-seca-lg.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Você coloca a roupa na lava e seca, seleciona o ciclo e, de repente, o painel pisca aquela mensagem que ninguém merece: “1e”. O coração até dá uma acelerada, né? Se você está vendo isso agora, respira, porque na maioria dos casos não é o fim do mundo e, principalmente, não é a morte do seu eletrodoméstico.
@@ -22,7 +22,7 @@ Esse código costuma aparecer quando a máquina interrompe o ciclo antes mesmo d
 
 ### Falta de entrada de água: o vilão mais comum
 
-A primeira coisa que eu verifico é se a torneira está aberta. Parece bobeira, mas já perdi a conta de quantas vezes o problema era só isso. Se a água não chega, a lavadora entende que algo está errado e trava o ciclo com o erro 1e.
+A primeira verificação é se a torneira está aberta. Parece bobeira, mas costuma ser a causa. Se a água não chega, a lavadora entende que algo está errado e trava o ciclo com o erro 1e.
 
 ### Pressão da água e o filtro da mangueira entupido
 
@@ -46,7 +46,7 @@ Esses detalhes já cortam metade do caminho. Se a máquina nem começou a encher
 
 ### Sinais que apontam para o lado certo
 
-A primeira coisa que eu verifico é a torneira. Parece óbvio, mas muita gente chama assistência e descobre que alguém fechou o registro. Abre a torneira e observa se a mangueira está dobrada ou amassada atrás da máquina. Água entrando devagar, com barulho de "coisinha fina", indica pressão baixa ou filtro entupido.
+A primeira verificação é a torneira. Parece óbvio, mas muita gente chama assistência e descobre que alguém fechou o registro. Abre a torneira e observa se a mangueira está dobrada ou amassada atrás da máquina. Água entrando devagar, com barulho de "coisinha fina", indica pressão baixa ou filtro entupido.
 
 Outro teste simples: desliga a lavadora e puxa a mangueira do ralo. Se sair pouca água quando você abre a torneira solta, o filtro da mangueira está sujo. Esse filtro fica na ponta que rosqueia na máquina, uma telinha minúscula que acumula areia e resíduo da caixa d'água.
 
@@ -96,13 +96,13 @@ Uma dica: na hora do agendamento, descreva exatamente o que você já fez. Isso 
 
 Depois de resolver o problema, o segredo é não deixar a situação se repetir. A boa notícia? A manutenção que evita esse tipo de falha é mais simples do que parece e não toma mais que dez minutos por mês.
 
-A primeira coisa que eu recomendo é criar o hábito de limpar o filtro da mangueira de entrada a cada duas semanas. Sabe aquela telinha que fica na ponta da mangueira, onde ela conecta na torneira?
+A primeira recomendação é criar o hábito de limpar o filtro da mangueira de entrada a cada duas semanas. Sabe aquela telinha que fica na ponta da mangueira, onde ela conecta na torneira?
 
 É ali que os pontinhos de sujeira se acumulam e, com o tempo, bloqueiam a passagem da água. Uma escovinha de dentes velha resolve perfeitamente.
 
 ### Cuidado com a torneira e a pressão
 
-Outro ponto que pouca gente observa: a torneira precisa estar totalmente aberta durante o ciclo. Eu sei, parece óbvio, mas muita gente abre pela metade para "economizar" e isso cria uma pressão irregular que confunde o sensor de nível da máquina. Deixe a torneira no máximo e só feche quando o programa terminar.
+Outro ponto que pouca gente observa: a torneira precisa estar totalmente aberta durante o ciclo. Parece óbvio, mas muita gente abre pela metade para "economizar" e isso cria uma pressão irregular que confunde o sensor de nível da máquina. Deixe a torneira no máximo e só feche quando o programa terminar.
 
 ### Atenção à mangueira
 

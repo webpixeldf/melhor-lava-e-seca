@@ -7,12 +7,12 @@ tags: ["erro ue lg lava e seca", "código UE LG", "carga desbalanceada", "redist
 author: "Marcelo França"
 keywords: ["erro ue lg lava e seca", "código UE LG", "carga desbalanceada", "redistribuir roupas", "centrifugação", "excesso de roupas"]
 image: "/images/blog/erro-ue-lg-lava-e-seca.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Parece um problema raro, mas na prática é uma das buscas mais comuns entre donos de lava e seca da LG. O temido “erro ue” surge do nada, a máquina para no meio do ciclo e você fica sem saber se é algo simples ou se precisa chamar um técnico.
 
-A boa notícia (e isso eu posso afirmar com tranquilidade): na maioria dos casos, o erro ue lg lava e seca está ligado à drenagem ou ao excesso de espuma, coisas que dá pra resolver em casa, sem desembolsar nada.
+A boa notícia (e a maior parte dos casos segue esse padrão): na maioria das vezes, o erro ue lg lava e seca está ligado à drenagem ou ao excesso de espuma, coisas que dá pra resolver em casa, sem desembolsar nada.
 
 Aqui você vai ver as causas mais prováveis, o passo a passo para diagnosticar e as soluções práticas para cada cenário.
 

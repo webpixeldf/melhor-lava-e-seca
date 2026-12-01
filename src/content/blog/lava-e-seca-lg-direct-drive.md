@@ -7,7 +7,7 @@ tags: ["lava e seca lg direct drive", "motor Direct Drive", "AI DD", "inverter L
 author: "Marcelo França"
 keywords: ["lava e seca lg direct drive", "motor Direct Drive", "AI DD", "inverter LG", "menor ruído", "menor vibração"]
 image: "/images/blog/lava-e-seca-lg-direct-drive.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 A lava e seca LG direct drive é uma das compras mais inteligentes que você pode fazer para a sua casa. Ela junta duas funções em um só eletrodoméstico, economizando espaço e tempo no dia a dia, e o motor de acionamento direto é o grande diferencial: menos barulho, menos vibração e mais durabilidade.
@@ -90,7 +90,7 @@ Outro clássico: pular a limpeza do filtro de fiapos. O aparelho avisa, mas tem 
 
 Tem também a turma do "vou deixar só secando e sair". Nunca, em hipótese nenhuma. Equipamento funcionando sem supervisão é risco de incêndio, independente da marca ou da tecnologia. O manual avisa, o bom senso também.
 
-E um erro que eu vejo muito: usar o ciclo delicado pra tudo. O modo mais suave existe pra proteger tecidos específicos. Se você usa sempre, a lavagem perde eficiência e o consumo de água e energia vai lá pra cima, sem necessidade.
+E um erro frequente: usar o ciclo delicado pra tudo. O modo mais suave existe pra proteger tecidos específicos. Se você usa sempre, a lavagem perde eficiência e o consumo de água e energia vai lá pra cima, sem necessidade.
 
 Respeite os limites de carga e os programas. Essa máquina entrega o melhor quando você deixa ela trabalhar como foi projetada.
 

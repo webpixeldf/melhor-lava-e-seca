@@ -7,7 +7,7 @@ tags: ["lava e seca 60 minutos", "ciclo rápido", "lavagem rápida", "secagem r�
 author: "Marcelo França"
 keywords: ["lava e seca 60 minutos", "ciclo rápido", "lavagem rápida", "secagem rápida", "programa expresso", "roupas pouco sujas"]
 image: "/images/blog/lava-e-seca-60-minutos.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Sim, dá para lavar e secar uma carga completa em 60 minutos, mas o resultado depende de como você usa a máquina. A lava e seca 60 minutos é uma realidade nos modelos mais modernos, que combinam ciclos rápidos com tecnologias que aceleram a secagem sem sacrificar as roupas.
@@ -82,7 +82,7 @@ Peça volumosa, como edredom, não entra nessa conta, ela precisa do ciclo compl
 
 ## O que não fazer
 
-Já vi gente encher o tambor até a boca pensando que o programa expresso resolve. O resultado é roupa que sai ensopada, amassada e com cheiro de mofo, sem contar o tempo extra que você perde refazendo tudo à mão. Regra de ouro: se a máquina pede meia carga, respeita. Ela não tá de brincadeira.
+Há quem encha o tambor até a boca pensando que o programa expresso resolve. O resultado é roupa que sai ensopada, amassada e com cheiro de mofo, sem contar o tempo extra que você perde refazendo tudo à mão. Regra de ouro: se a máquina pede meia carga, respeita. Ela não tá de brincadeira.
 
 Outro erro clássico é jogar qualquer tecido no ciclo rápido. Aquele vestido de seda que você ama? Vira uma peça encolhida e cheia de bolinhas. Peça de lã? Melhor nem comentar. O programa expresso é feito pra roupa de uso diário, aquela que você usou por algumas horas e não tá suja de verdade.
 
@@ -104,7 +104,7 @@ Não exatamente, mas ele desgasta mais do que um programa normal. A água quente
 
 ### Posso lavar tênis no programa expresso?
 
-Olha, eu não recomendo. O tambor gira rápido demais e o tênis bate com força nas paredes da máquina. Além do barulho, a sola pode danificar o tambor. Se precisar lavar, coloque dentro de um saco próprio e escolha o ciclo delicado, mesmo que demore mais.
+Não se recomenda. O tambor gira rápido demais e o tênis bate com força nas paredes da máquina. Além do barulho, a sola pode danificar o tambor. Se precisar lavar, coloque dentro de um saco próprio e escolha o ciclo delicado, mesmo que demore mais.
 
 ### Todo mundo usa o ciclo rápido do mesmo jeito?
 

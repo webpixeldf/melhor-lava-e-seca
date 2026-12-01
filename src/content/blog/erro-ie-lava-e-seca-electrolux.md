@@ -7,7 +7,7 @@ tags: ["erro ie lava e seca electrolux", "código IE", "entrada de água", "mang
 author: "Marcelo França"
 keywords: ["erro ie lava e seca electrolux", "código IE", "entrada de água", "mangueira", "válvula de entrada", "pressão da água"]
 image: "/images/blog/erro-ie-lava-e-seca-electrolux.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 Lá pelas nove da noite, com a cesta de roupa na mão, apertei o botão da lava e seca e a máquina travou no painel, piscando as letras "IE". Aquele código pequeno no display foi suficiente pra transformar a rotina num quebra-cabeça.
@@ -80,7 +80,7 @@ Agora é o momento de ser honesto com você: existe um limite claro entre o que 
 
 ### Quando o problema é interno
 
-Aqui entra o que eu não recomendo tentar: a válvula de entrada de água. Ela fica dentro da carcaça e pode estar com a bobina queimada ou o diafragma travado, coisas que exigem teste com multímetro e peça de reposição original. Mexer nela sem experiência arrisca danificar a placa eletrônica, e aí o conserto fica bem mais salgado.
+Aqui entra o que não se recomenda tentar: a válvula de entrada de água. Ela fica dentro da carcaça e pode estar com a bobina queimada ou o diafragma travado, coisas que exigem teste com multímetro e peça de reposição original. Mexer nela sem experiência arrisca danificar a placa eletrônica, e aí o conserto fica bem mais salgado.
 
 Outro sinal de que é hora de desistir: se a lavadora nem sinaliza mais o código, mas também não enche o cesto e faz aquele barulho de motor forçando, pare. Pode ser a bomba ou o pressostato, componentes internos que precisam de diagnóstico profissional.
 

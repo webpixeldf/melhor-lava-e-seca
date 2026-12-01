@@ -7,7 +7,7 @@ tags: ["amortecedor lava e seca midea", "vibração excessiva", "barulho ao cent
 author: "Marcelo França"
 keywords: ["amortecedor lava e seca midea", "vibração excessiva", "barulho ao centrifugar", "suspensão do tambor", "troca do amortecedor", "peças Midea"]
 image: "/images/blog/amortecedor-lava-e-seca-midea.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 “Será que é o amortecedor da lava e seca Midea que estragou?”. Essa é a pergunta que martela na cabeça quando a máquina começa a bater durante o ciclo de centrifugação, fazendo um barulho de socos na parede ou pulando de um lado pro outro.
@@ -78,7 +78,7 @@ A tentação de resolver tudo em casa é grande, mas tem coisa que só piora o q
 
 Outro clássico é apertar os parafusos da base com força excessiva. Isso comprime a borracha interna e encurta a vida útil do componente. Se a máquina continua pulando, o problema raramente é falta de aperto.
 
-### O que eu já vi dar errado
+### O que costuma dar errado
 
 Tem gente que resolve "dar uma folga" no amortecedor pra ver se a vibração passa. Péssima ideia, o tambor perde o alinhamento e pode amassar a carcaça por dentro. E sim, isso significa gastar com peça nova e funilaria.
 

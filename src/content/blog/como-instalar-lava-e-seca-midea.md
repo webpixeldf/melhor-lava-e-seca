@@ -7,7 +7,7 @@ tags: ["como instalar lava e seca midea", "instalar lava e seca midea", "painel 
 author: "Marcelo França"
 keywords: ["como instalar lava e seca midea", "instalar lava e seca midea", "painel da lava e seca", "programas de lavagem", "ciclo de secagem", "lavagem delicada"]
 image: "/images/blog/como-instalar-lava-e-seca-midea.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T15:00:00Z"
 ---
 
 “Comprei uma lava e seca Midea e agora? Instalo eu mesmo ou chamo um técnico?”, essa é a pergunta que passa na cabeça de todo mundo quando o caminhão da entrega some na esquina. Se você está lendo isso, provavelmente está encarando a caixa no chão da sala, com o manual na mão e um pouco de receio de fazer besteira.
@@ -96,7 +96,7 @@ Se nada disso resolver, vale chamar um técnico autorizado. Ter a garantia intac
 
 A trava da porta existe por um motivo: proteger você de abrir o tambor com água quente dentro. Quando a máquina está no ciclo de secagem, a porta só libera depois que a temperatura baixa. Se você forçar, pode quebrar o mecanismo, e aí a máquina nem liga mais, porque o sistema entende que a porta está aberta.
 
-Já vi gente usando faca pra "destravar" na marra. Resultado: assistência técnica e um prejuízo que dava pra evitar. Se o painel mostra que está travada, espere. O ciclo de secagem pode levar alguns minutos extras pra esfriar, e isso é normal. Forçar só transforma um problema simples numa troca de peça cara.
+Há quem use faca pra "destravar" na marra. Resultado: assistência técnica e um prejuízo que dava pra evitar. Se o painel mostra que está travada, espere. O ciclo de secagem pode levar alguns minutos extras pra esfriar, e isso é normal. Forçar só transforma um problema simples numa troca de peça cara.
 
 ### Encher o dispenser até a borda
 
