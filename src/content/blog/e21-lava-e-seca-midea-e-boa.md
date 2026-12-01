@@ -5,7 +5,7 @@ date: "2026-08-14T13:38:03-03:00"
 category: "Review"
 author: "Marcelo França"
 image: "/images/blog/e21-lava-e-seca-midea-e-boa.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.midea.com/br/wp-content/uploads/2021/07/Manual-do-usu%C3%A1rio-17.pdf"]
 ---
@@ -32,4 +32,4 @@ Compare capacidade de lavagem, capacidade de secagem, dimensões e disponibilida
 
 ## Referências consultadas
 
-- [Midea — manual Storm Wash, seção de códigos](https://www.midea.com/br/wp-content/uploads/2021/07/Manual-do-usu%C3%A1rio-17.pdf)
+- [Midea, manual Storm Wash, seção de códigos](https://www.midea.com/br/wp-content/uploads/2021/07/Manual-do-usu%C3%A1rio-17.pdf)

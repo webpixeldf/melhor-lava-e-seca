@@ -5,7 +5,7 @@ date: "2026-07-23T18:23:45-03:00"
 category: "Review"
 author: "Marcelo França"
 image: "/images/blog/lava-e-seca-wd13t-e-boa.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd5300t-13kg-gray-wd13t504dbnfaz/"]
 ---
@@ -34,4 +34,4 @@ A [seleção principal](/#comparativo) inclui a WD13FG identificada separadament
 
 ## Referências consultadas
 
-- [Samsung — ficha WD13T504DBNFAZ](https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd5300t-13kg-gray-wd13t504dbnfaz/)
+- [Samsung, ficha WD13T504DBNFAZ](https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd5300t-13kg-gray-wd13t504dbnfaz/)

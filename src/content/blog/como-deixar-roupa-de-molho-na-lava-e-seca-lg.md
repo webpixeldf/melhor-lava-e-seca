@@ -7,10 +7,10 @@ tags: ["como deixar roupa de molho na lava e seca lg", "pré-lavagem", "molho", 
 author: "Marcelo França"
 keywords: ["como deixar roupa de molho na lava e seca lg", "pré-lavagem", "molho", "programas LG", "AI DD", "ciclo delicado"]
 image: "/images/blog/como-deixar-roupa-de-molho-na-lava-e-seca-lg.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
-Aquele molho de roupa branca com água sanitária, ou a peça manchada que precisa ficar de remolho antes da lavagem… aí você abre o painel da sua lava e seca LG e não acha um botãozinho escrito “molho”. Dá um desespero, né? O recurso existe — só que ele está escondido dentro de outra função.
+Aquele molho de roupa branca com água sanitária, ou a peça manchada que precisa ficar de remolho antes da lavagem… aí você abre o painel da sua lava e seca LG e não acha um botãozinho escrito “molho”. Dá um desespero, né? O recurso existe, só que ele está escondido dentro de outra função.
 
 Entender como deixar roupa de molho na lava e seca LG não é nenhum mistério de outro mundo, mas exige saber onde procurar e qual programa ativar. Neste guia rápido, você vai ver o caminho no painel, quais situações pedem esse recurso e como adaptar o ciclo sem danificar o equipamento.
 
@@ -18,33 +18,33 @@ Assim você aproveita a máquina sem depender de balde e tanque.
 
 ## Como deixar roupa de molho na lava e seca LG: o que você vai precisar
 
-Antes de sair apertando botão, deixa eu te adiantar o que faz diferença. Não tem segredo, mas organização aqui evita retrabalho — ninguém quer descobrir no meio do ciclo que faltou produto ou que a peça não podia ir junto.
+Antes de sair apertando botão, deixa eu te adiantar o que faz diferença. Não tem segredo, mas organização aqui evita retrabalho, ninguém quer descobrir no meio do ciclo que faltou produto ou que a peça não podia ir junto.
 
 ### Checklist antes de começar
 
-- A máquina precisa estar **nivelada e com a mangueira de água ligada** na torneira — parece obvio, mas já vi gente travando o ciclo por causa de torneira fechada.
+- A máquina precisa estar **nivelada e com a mangueira de água ligada** na torneira, parece obvio, mas já vi gente travando o ciclo por causa de torneira fechada.
 - **Acesso ao painel liberado**: confira se o visor responde ao toque e se o seletor de programas gira sem travar.
 - **Detergente líquido ou em po** para a etapa de pré-lavagem, além do sabão normal do ciclo principal. Nada de misturar produtos sem ler o rotulo.
 - **Espaço ao redor do equipamento** para abrir a porta e tirar as roupas molhadas sem tropecar em cesto ou balde.
 - Um **balde ou bacia** se você quiser pretratar uma mancha específica antes de colocar tudo pra lavar.
-- **Roupas separadas por cor e tipo de tecido**, com etiquetas checadas — o que vale pra lavagem comum vale pro molho.
+- **Roupas separadas por cor e tipo de tecido**, com etiquetas checadas, o que vale pra lavagem comum vale pro molho.
 - **Pelo menos meia hora livre**: o processo de deixar de molho dentro da lava e seca LG não é um ciclo expresso, ele demanda um tempo maior de programa.
 
-Com isso em mãos, você já pode explorar os recursos que a própria máquina oferece. E tem mais opção do que a galera imagina — muita gente usa so o modo normal e ignora funções que resolvem justamente o caso de roupa muito suja. Vamos ver isso na próxima parte.
+Com isso em mãos, você já pode explorar os recursos que a própria máquina oferece. E tem mais opção do que a galera imagina, muita gente usa so o modo normal e ignora funções que resolvem justamente o caso de roupa muito suja. Vamos ver isso na próxima parte.
 
 ## Como deixar roupa de molho na lava e seca LG: passo a passo
 
 O caminho mais direto é usar o recurso de pré-lavagem, que já faz o trabalho de deixar a roupa de molho sem você precisar ficar vigiando o relógio. Mas existem outros truques no painel que resolvem bem para aquelas peças que voltaram da viagem com mancha de suor ou terra. Você vai ver a ordem certa de fazer isso.
 
-1. **Separe e trate as manchas antes de qualquer coisa.** Jogue as roupas muito sujas na máquina e aplique um pouco de detergente líquido direto nas áreas mais críticas — colarinho, axila, punho. Esse contato inicial com o produto já é metade do trabalho do molho.
+1. **Separe e trate as manchas antes de qualquer coisa.** Jogue as roupas muito sujas na máquina e aplique um pouco de detergente líquido direto nas áreas mais críticas, colarinho, axila, punho. Esse contato inicial com o produto já é metade do trabalho do molho.
 
-2. **Selecione o programa de pré-lavagem no painel.** Na lava e seca LG você encontra essa opção nas configurações do ciclo de lavagem. Ela adiciona uma etapa extra de molho antes da lavagem principal, com a roupa submersa em água e produto por alguns minutos. Depois que o ciclo termina a pré-lavagem, a máquina segue sozinha para o enxágue e a centrifugação — você não precisa fazer mais nada.
+2. **Selecione o programa de pré-lavagem no painel.** Na lava e seca LG você encontra essa opção nas configurações do ciclo de lavagem. Ela adiciona uma etapa extra de molho antes da lavagem principal, com a roupa submersa em água e produto por alguns minutos. Depois que o ciclo termina a pré-lavagem, a máquina segue sozinha para o enxágue e a centrifugação, você não precisa fazer mais nada.
 
 3. **Se a peça estiver muito suja, use o modo de molho intenso.** Alguns modelos trazem essa função dentro das opções de pré-lavagem, com um tempo de imersão maior. Vale a pena ativar quando a roupa ficou dias no cesto ou tem cheiro forte de suor seco. Se o seu painel não mostrar essa alternativa, pode deixar a pré-lavagem padrão que ela já dá conta.
 
 4. **Ajuste a temperatura da água para o tipo de tecido.** O programa delicado, por exemplo, trabalha com água fria ou morna, ideal para peças de seda, renda ou lingerie. Já roupas de algodão aguentam água mais quente, o que potencializa a ação do molho contra manchas de gordura. Confira a etiqueta e escolha a temperatura que o tecido suporta antes de apertar iniciar.
 
-5. **Adicione o amaciante no compartimento certo e acione o ciclo completo.** Coloque o sabão no distribuidor principal e o amaciante no reservatório com a florzinha. Depois, selecione um programa completo — sintéticos ou algodões, por exemplo — que inclua a pré-lavagem que você configurou no passo 2. A máquina inicia o molho, faz a lavagem principal e segue até o fim sozinha.
+5. **Adicione o amaciante no compartimento certo e acione o ciclo completo.** Coloque o sabão no distribuidor principal e o amaciante no reservatório com a florzinha. Depois, selecione um programa completo, sintéticos ou algodões, por exemplo, que inclua a pré-lavagem que você configurou no passo 2. A máquina inicia o molho, faz a lavagem principal e segue até o fim sozinha.
 
 6. **Ative o recurso de limpeza inteligente se a carga for muito grande.** Quando você enche a máquina com edredom ou muitas toalhas, vale acionar o modo de lavagem que identifica o peso da roupa e ajusta a quantidade de água. Isso garante que o molho alcance todas as peças, inclusive as que ficam no fundo do cesto. Na prática, é uma ajudinha extra para que a pré-lavagem não passe batido em nenhuma roupa.
 
@@ -66,7 +66,7 @@ Se ainda restar resíduo, não desanima: repita o processo numa próxima leva. A
 
 ### ### A roupa saiu com mancha de sabão?
 
-Isso acontece quando o molho foi curto demais ou a quantidade de sabão passou do ponto. A pré-lavagem da LG não foi feita para receber uma carga extra de detergente — ela já dosa o necessário. Se você turbinou na mão, o excesso de espuma impede o enxágue de agir direito.
+Isso acontece quando o molho foi curto demais ou a quantidade de sabão passou do ponto. A pré-lavagem da LG não foi feita para receber uma carga extra de detergente, ela já dosa o necessário. Se você turbinou na mão, o excesso de espuma impede o enxágue de agir direito.
 
 A verificação é simples: abra a gaveta de produtos e veja se o compartimento do sabão ainda tem resíduo pastoso. Se tiver, o problema é dose, não ciclo. Reduza pela metade na próxima vez e deixe o recurso fazer o trabalho.
 
@@ -78,7 +78,7 @@ Roupas muito sujas pedem o ciclo delicado com pré-lavagem, não o programa ráp
 
 ### ### A porta destravou sozinha no meio do molho
 
-Isso é segurança, não defeito. A LG libera a trava em alguns pontos do ciclo para você alcançar algo esquecido. Se isso te incomoda, use a função que mantém tudo lacrado até o fim — geralmente indicada no painel com um cadeado.
+Isso é segurança, não defeito. A LG libera a trava em alguns pontos do ciclo para você alcançar algo esquecido. Se isso te incomoda, use a função que mantém tudo lacrado até o fim, geralmente indicada no painel com um cadeado.
 
 Se o problema persistir, confira se a borracha da porta está limpa. Detergente acumulado ali faz o sensor de vedação entender que há vazamento.
 
@@ -100,7 +100,7 @@ Deixe o ciclo rodar completo. A lógica interna decide o tempo certo de cada fas
 
 Camisa de trabalho com graxa dividindo espaço com meia e camiseta leve é pedir pra sair tudo com resíduo. A água saturada não consegue agir em dois extremos ao mesmo tempo. Se o molho for pra uma peça crítica, separe uma leva só pra ela.
 
-Assim o ciclo delicado com pré-lavagem concentra o esforço onde precisa — e o resto continua com o programa normal.
+Assim o ciclo delicado com pré-lavagem concentra o esforço onde precisa, e o resto continua com o programa normal.
 
 O segredo do molho que funciona é respeitar os limites da carga.
 
@@ -110,7 +110,7 @@ Olha, o molho dentro da máquina já resolve bem o caso sem você precisar dormi
 
 ### Preciso usar água quente no molho?
 
-Só em casos específicos, como mancha de gordura ou roupa de cama. Pra sujeira comum do dia a dia, a água fria já dá conta e ainda protege as cores. Água quente demais pode fixar manchas de proteína, tipo sangue ou suor — evita.
+Só em casos específicos, como mancha de gordura ou roupa de cama. Pra sujeira comum do dia a dia, a água fria já dá conta e ainda protege as cores. Água quente demais pode fixar manchas de proteína, tipo sangue ou suor, evita.
 
 ### O que acontece se eu esquecer uma peça dentro?
 
@@ -118,7 +118,7 @@ A máquina não abre sozinha, então ela fica lá até você lembrar. Só que o 
 
 ### Esse recurso serve pra qualquer tipo de tecido?
 
-A pré-lavagem agita mais no começo, então renda, seda e tecidos delicados não curtEM esse tratamento. Pra eles, melhor usar o ciclo delicado sem fase extra. O molho é pra roupa reforçada, jeans, toalha e uniforme que realmente precisam de ajuda.
+A pré-lavagem agita mais no começo, então renda, seda e tecidos delicados não curtEM esse tratamento. Pra eles, melhor usar o ciclo delicado sem fase extra. O molho é pra roupa reforçada, jeans, toalha e uniforme que precisam de ajuda.
 
 Se a ideia é comparar antes de comprar, dá uma olhada na [seleção das melhores lava e seca do mercado](/).
 

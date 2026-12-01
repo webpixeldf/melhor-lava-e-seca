@@ -7,10 +7,10 @@ tags: ["lava e seca samsung não está drenando a água", "bomba de drenagem", "
 author: "Marcelo França"
 keywords: ["lava e seca samsung não está drenando a água", "bomba de drenagem", "filtro de drenagem", "mangueira de saída", "erro OE", "água parada"]
 image: "/images/blog/lava-e-seca-samsung-nao-esta-drenando-a-agua.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
-Sua lava e seca Samsung não está drenando a água, e sim, isso tem conserto. Na maioria dos casos, o problema está num filtro entupido, na mangueira torcida ou numa bomba de drenagem que travou — e não num defeito grave da máquina.
+Sua lava e seca Samsung não está drenando a água, e sim, isso tem conserto. Na maioria dos casos, o problema está num filtro entupido, na mangueira torcida ou numa bomba de drenagem que travou, e não num defeito grave da máquina.
 
 Neste guia de 2026, você vai ver o passo a passo para diagnosticar e resolver cada uma dessas causas sem precisar chamar um técnico às pressas. A gente vai começar pelo vilão mais comum, o filtro, que acumula fiapos e moedas, e depois seguir para checagens rápidas que você faz em casa, como a posição da mangueira e o teste da bomba.
 
@@ -18,15 +18,15 @@ Também vou explicar quando vale a pena insistir no reparo e em que situação �
 
 ## Lava e seca Samsung não está drenando a água: o que causa
 
-Se a água fica parada no tambor depois do ciclo, o problema quase sempre começa pequeno e vai crescendo. Na maioria dos casos, dá pra resolver em casa sem chamar técnico — desde que você descubra a causa certa.
+Se a água fica parada no tambor depois do ciclo, o problema quase sempre começa pequeno e vai crescendo. Na maioria dos casos, dá pra resolver em casa sem chamar técnico, desde que você descubra a causa certa.
 
 ### O filtro de drenagem é o suspeito número um
 
-Fiapo, moedas, botão, fio de cabelo: tudo isso se acumula no filtro que fica na parte da frente da máquina, atrás de uma tampinha. Quando ele entope, a água simplesmente não escoa. É a causa mais comum, e a mais fácil de resolver: desparafuse, limpe e encaixe de volta.
+Fiapo, moedas, botão, fio de cabelo: tudo isso se acumula no filtro que fica na parte da frente da máquina, atrás de uma tampinha. Quando ele entope, a água não escoa. É a causa mais comum, e a mais fácil de resolver: desparafuse, limpe e encaixe de volta.
 
 ### A bomba de drenagem pode estar travada
 
-Se o filtro está limpo e ainda assim a água não sai, o problema pode estar na bomba. Um objeto pequeno, tipo um clips ou uma tampa de caneta, consegue travar o rotor. Nesse caso, você vai ouvir a máquina tentando funcionar, mas sem sucesso — um zumbido contínuo é o sintoma clássico.
+Se o filtro está limpo e ainda assim a água não sai, o problema pode estar na bomba. Um objeto pequeno, tipo um clips ou uma tampa de caneta, consegue travar o rotor. Nesse caso, você vai ouvir a máquina tentando funcionar, mas sem sucesso, um zumbido contínuo é o sintoma clássico.
 
 ### Mangueira de saída dobrada ou entupida
 
@@ -38,7 +38,7 @@ Menos comum, mas possível: o sensor que detecta o nível da água pode falhar e
 
 ### Cada sintoma aponta um caminho
 
-Se a água parada vem acompanhada de um ruído de motor "preso", como um zumbido contínuo, a bomba está tentando trabalhar e não consegue. Já o silêncio total indica que o componente nem ligou — o que pode ser problema elétrico ou no sensor de nível, que não avisa que o tambor está cheio.
+Se a água parada vem acompanhada de um ruído de motor "preso", como um zumbido contínuo, a bomba está tentando trabalhar e não consegue. Já o silêncio total indica que o componente nem ligou, o que pode ser problema elétrico ou no sensor de nível, que não avisa que o tambor está cheio.
 
 Repare também no código de erro. Se o visor mostra "OE", a máquina está dizendo exatamente o que você suspeita: falha na drenagem. O "UE" aponta desbalanceamento, que às vezes trava o ciclo antes da etapa de esvaziamento. Anote qual mensagem aparece antes de desligar tudo.
 
@@ -46,7 +46,7 @@ Repare também no código de erro. Se o visor mostra "OE", a máquina está dize
 
 Comece pelo mais simples: desligue a lava e seca Samsung não está drenando a água e mexa na mangueira de saída atrás do aparelho. Ela precisa estar esticada, sem dobra ou aperto contra a parede. Se estiver torta, esse pode ser o único vilão.
 
-Depois, com a máquina vazia e desligada, gire o tambor manualmente. Se ele travar, algo sólido está preso. Se girar livre, o problema tende a estar na bomba de drenagem ou no filtro. Testar com um ciclo curto sem roupa ajuda a confirmar se a falha persiste — só observe se a água sai no momento certo.
+Depois, com a máquina vazia e desligada, gire o tambor manualmente. Se ele travar, algo sólido está preso. Se girar livre, o problema tende a estar na bomba de drenagem ou no filtro. Testar com um ciclo curto sem roupa ajuda a confirmar se a falha persiste, só observe se a água sai no momento certo.
 
 ## Lava e seca Samsung não está drenando a água: como resolver passo a passo
 
@@ -66,7 +66,7 @@ Vou te guiar por uma sequência prática, da solução mais óbvia até a mais t
 
 ### Limpe a bomba de drenagem
 
-5. **Abra a tampa do filtro na parte frontal inferior** — ali na base, atrás da tampinha redonda. Gire o filtro no sentido anti-horário e remova com cuidado: vai sair água, então tenha panos ou uma bacia baixa por perto.
+5. **Abra a tampa do filtro na parte frontal inferior**, ali na base, atrás da tampinha redonda. Gire o filtro no sentido anti-horário e remova com cuidado: vai sair água, então tenha panos ou uma bacia baixa por perto.
 
 6. **Examine a carcaça da bomba com uma lanterna** depois de remover o filtro. Moedas, botões e fiapos se acumulam nesse compartimento e travam o impulsor. Retire qualquer objeto e gire a turbina com o dedo para confirmar que ela se move livremente.
 
@@ -78,7 +78,7 @@ Se a bomba estiver travada ou queimada, a troca é simples para quem entende do 
 
 ## O que não dá pra resolver em casa
 
-Tem uma linha clara entre o reparo caseiro e o que pede mão de obra especializada. Se você já limpou o filtro de drenagem, conferiu a mangueira de saída do começo ao fim e o erro OE continua aparecendo, pare. Insistir nesse ponto pode queimar a bomba de drenagem de vez — e aí o conserto fica bem mais caro.
+Tem uma linha clara entre o reparo caseiro e o que pede mão de obra especializada. Se você já limpou o filtro de drenagem, conferiu a mangueira de saída do começo ao fim e o erro OE continua aparecendo, pare. Insistir nesse ponto pode queimar a bomba de drenagem de vez, e aí o conserto fica bem mais caro.
 
 ### Quando a manutenção exige técnico
 
@@ -88,7 +88,7 @@ E o risco de insistir? Água parada por dias vira criadouro de mofo e mau cheiro
 
 ## Prevenção: a rotina que resolve
 
-A gente só lembra do filtro quando a água resolve ficar. Mas uma olhada rápida a cada quinze dias evita o drama inteiro. Vale criar o hábito de conferir depois daquelas lavagens pesadas, de roupa de cama ou toalha felpuda — é ali que o fiapo se acumula e começa a história do entupimento.
+A gente só lembra do filtro quando a água resolve ficar. Mas uma olhada rápida a cada quinze dias evita o drama inteiro. Vale criar o hábito de conferir depois daquelas lavagens pesadas, de roupa de cama ou toalha felpuda, é ali que o fiapo se acumula e começa a história do entupimento.
 
 ### O que checar e quando
 
@@ -110,7 +110,7 @@ Não vale a pena insistir. Ciclos seguintes acumulam mais água e forçam a bomb
 
 ### Onde fica o filtro de drenagem?
 
-Na parte da frente, atrás de uma tampinha circular, geralmente na base inferior direita. Alguns modelos escondem atrás de um painel que se encaixa. Com a máquina desligada e vazia, abra devagar — ainda sai um restinho de água pela tampa.
+Na parte da frente, atrás de uma tampinha circular, geralmente na base inferior direita. Alguns modelos escondem atrás de um painel que se encaixa. Com a máquina desligada e vazia, abra devagar, ainda sai um restinho de água pela tampa.
 
 ### Seguro cobre esse tipo de conserto?
 

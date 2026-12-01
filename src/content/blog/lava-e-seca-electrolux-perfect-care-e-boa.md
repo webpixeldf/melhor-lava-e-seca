@@ -5,7 +5,7 @@ date: "2026-08-04T18:50:55-03:00"
 category: "Review"
 author: "Marcelo França"
 image: "/images/blog/lava-e-seca-electrolux-perfect-care-e-boa.webp"
-updated: "2026-12-01T14:08:41Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://loja.electrolux.com.br/lava-e-seca-electrolux-11kg-branca-perfect-care-inverter-com-agua-quente-vapor--lsp11-/p"]
 ---
@@ -40,6 +40,6 @@ Sim, como candidata a comparação se a capacidade de secagem e a instalação a
 
 ## Referências consultadas
 
-- [Electrolux — ficha ou manual do modelo](https://loja.electrolux.com.br/lava-e-seca-electrolux-11kg-branca-perfect-care-inverter-com-agua-quente-vapor--lsp11-/p)
+- [Electrolux, ficha ou manual do modelo](https://loja.electrolux.com.br/lava-e-seca-electrolux-11kg-branca-perfect-care-inverter-com-agua-quente-vapor--lsp11-/p)
 
 Se você ainda compara marcas, o [artigo sobre marcas de lava e seca](/blog/melhores-marca-de-lava-e-seca/) explica como fazer essa comparação sem generalizar.

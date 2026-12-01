@@ -7,14 +7,14 @@ tags: ["erro h3 lava e seca electrolux", "código H3", "aquecimento", "resistên
 author: "Marcelo França"
 keywords: ["erro h3 lava e seca electrolux", "código H3", "aquecimento", "resistência elétrica", "sensor de temperatura", "termistor"]
 image: "/images/blog/erro-h3-lava-e-seca-electrolux.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
 O erro H3 na lava e seca Electrolux indica um problema no aquecimento da água.
 
 Na prática, a máquina detecta que a temperatura não sobe como deveria e interrompe o ciclo pra evitar danos ao motor ou às roupas. Na maioria dos casos, a causa é o elemento de aquecimento (a resistência) queimado ou com mau contato, mas também pode ser um sensor de temperatura com defeito ou até a mangueira de drenagem entupida.
 
-Neste guia, vou te mostrar como diagnosticar cada uma dessas causas em casa, na ordem certa, e o que fazer em cada situação. Você vai aprender a testar a resistência com um multímetro, verificar o sensor e identificar se o problema é na placa eletrônica — além de saber quando vale a pena chamar um técnico.
+Neste guia, vou te mostrar como diagnosticar cada uma dessas causas em casa, na ordem certa, e o que fazer em cada situação. Você vai aprender a testar a resistência com um multímetro, verificar o sensor e identificar se o problema é na placa eletrônica, além de saber quando vale a pena chamar um técnico.
 
 ## Erro h3 lava e seca Electrolux: o que causa
 
@@ -22,7 +22,7 @@ Quando o painel da sua lavadora exibe o código H3, ela está gritando que não 
 
 ### O termistor: o sensor que enlouquece
 
-A causa mais comum é o termistor, aquele sensor de temperatura que fica lá no fundo do tanque. Ele mede o calor da água e manda a informação pra placa. Com o tempo, acumula resíduo de sabão e calcário, lê valores errados e o sistema entende que precisa aquecer sem parar — ou que não aqueceu nada.
+A causa mais comum é o termistor, aquele sensor de temperatura que fica lá no fundo do tanque. Ele mede o calor da água e manda a informação pra placa. Com o tempo, acumula resíduo de sabão e calcário, lê valores errados e o sistema entende que precisa aquecer sem parar, ou que não aqueceu nada.
 
 O sintoma clássico: a roupa sai fria e o erro aparece no meio do ciclo.
 
@@ -30,7 +30,7 @@ O sintoma clássico: a roupa sai fria e o erro aparece no meio do ciclo.
 
 Se o sensor está ok, o suspeito é a resistência elétrica. Ela trabalha pesado, esquentando a água em toda lavagem com aquecimento, e acaba queimando como uma lâmpada velha. Quando isso acontece, a máquina até funciona no ciclo frio, mas trava no aquecimento.
 
-O teste de continuidade feito por um técnico resolve a dúvida em minutos — e a troca não é cara.
+O teste de continuidade feito por um técnico resolve a dúvida em minutos, e a troca não é cara.
 
 Causas menos frequentes envolvem fiação rompida entre a placa e o sensor, ou a própria placa eletrônica com defeito. Se você já trocou resistência e termistor e o erro persiste, o problema provavelmente é eletrônico, aí o melhor é chamar uma assistência autorizada.
 
@@ -38,7 +38,7 @@ Causas menos frequentes envolvem fiação rompida entre a placa e o sensor, ou a
 
 Antes de chamar a assistência, dá pra fazer um diagnóstico caseiro rápido. A máquina esquenta pouco ou a água sai fria? O ciclo de lavagem termina, mas a roupa continua úmida? Esses dois sintomas apontam quase sempre pro mesmo caminho: o sistema de aquecimento.
 
-O teste mais simples começa pelo sensor de temperatura. Desligue a lavadora da tomada, abra o painel traseiro e localize o termistor — geralmente perto da resistência, lá embaixo. Com um multímetro em mãos, meça a resistência dele em temperatura ambiente: costuma ficar entre 5 e 10 kΩ.
+O teste mais simples começa pelo sensor de temperatura. Desligue a lavadora da tomada, abra o painel traseiro e localize o termistor, geralmente perto da resistência, lá embaixo. Com um multímetro em mãos, meça a resistência dele em temperatura ambiente: costuma ficar entre 5 e 10 kΩ.
 
 Se o valor vier zerado ou infinito, o sensor estragou e é ele que está gerando o alarme.
 
@@ -46,11 +46,11 @@ Se o valor vier zerado ou infinito, o sensor estragou e é ele que está gerando
 
 Sensor funcionando? Então o próximo passo é verificar a resistência elétrica. Ela pode estar rompida ou com acúmulo de calcário, o que impede o aquecimento da água. Pra testar, meça a continuidade entre os terminais: se não houver leitura, a peça precisa ser trocada.
 
-Fiação rompida entre a placa e o sensor também engana. Puxe os conectores com cuidado e observe se algum fio está esbranquiçado, derretido ou solto. Movimentos bruscos da centrífuga costumam causar esses rasgos — vale checar antes de culpar a placa eletrônica, que é a hipótese mais cara.
+Fiação rompida entre a placa e o sensor também engana. Puxe os conectores com cuidado e observe se algum fio está esbranquiçado, derretido ou solto. Movimentos bruscos da centrífuga costumam causar esses rasgos, vale checar antes de culpar a placa eletrônica, que é a hipótese mais cara.
 
 ## Erro h3 lava e seca Electrolux: como resolver passo a passo
 
-Antes de encarar o procedimento, desligue a máquina da tomada e aguarde uns dez minutos. Isso zera a placa eletrônica e, em alguns casos, o alarme some sozinho. Se o código persistir, siga a ordem abaixo — do mais simples ao mais trabalhoso.
+Antes de encarar o procedimento, desligue a máquina da tomada e aguarde uns dez minutos. Isso zera a placa eletrônica e, em alguns casos, o alarme some sozinho. Se o código persistir, siga a ordem abaixo, do mais simples ao mais trabalhoso.
 
 ### Verificações rápidas que resolvem na hora
 
@@ -64,11 +64,11 @@ Antes de encarar o procedimento, desligue a máquina da tomada e aguarde uns dez
 
 4. **Inspecione o conector do sensor e os fios até a placa.** Puxe levemente os cabos: um terminal oxidado ou frouxo interrompe o sinal. Limpe com spray de contato e reconecte firmemente; muitas vezes é só mau contato.
 
-5. **Teste a resistência elétrica com o multímetro.** Localize-a atrás do tanque, desconecte os terminais e meça a continuidade. Sem continuidade, ela está rompida e precisa ser substituída — é uma peça que desgasta com o tempo e o uso intenso de secagem.
+5. **Teste a resistência elétrica com o multímetro.** Localize-a atrás do tanque, desconecte os terminais e meça a continuidade. Sem continuidade, ela está rompida e precisa ser substituída, é uma peça que desgasta com o tempo e o uso intenso de secagem.
 
 6. **Olhe o estado da resistência sem desmontar tudo.** Se você vê pontos escuros, bolhas ou rachaduras na carcaça, nem precisa medir: está condenada. Nesse caso, a troca exige abrir a base da lavadora, então avalie se vale a pena chamar a assistência.
 
-Se depois de todas essas verificações o alarme insiste em aparecer, o diagnóstico aponta para a placa eletrônica. Aí o serviço é mais delicado e exige ferramenta específica — nesse ponto, um técnico credenciado resolve mais rápido do que você arriscar queimar o módulo inteiro.
+Se depois de todas essas verificações o alarme insiste em aparecer, o diagnóstico aponta para a placa eletrônica. Aí o serviço é mais delicado e exige ferramenta específica, nesse ponto, um técnico credenciado resolve mais rápido do que você arriscar queimar o módulo inteiro.
 
 ## O que não dá pra resolver em casa
 
@@ -88,7 +88,7 @@ A maioria dos casos de erro h3 lava e seca Electrolux nasce de um descuido simpl
 
 ### Limpeza preventiva a cada dois meses
 
-Rode um ciclo vazio com a máquina no nível máximo de água. Adicione 200 gramas de ácido cítrico direto no cesto — é barato, acha em qualquer casa de produtos naturais. Deixe o programa completo terminar. O ácido dissolve o calcário sem agredir as borrachas nem o aço.
+Rode um ciclo vazio com a máquina no nível máximo de água. Adicione 200 gramas de ácido cítrico direto no cesto, é barato, acha em qualquer casa de produtos naturais. Deixe o programa completo terminar. O ácido dissolve o calcário sem agredir as borrachas nem o aço.
 
 ### Cuidado com a secagem excessiva
 

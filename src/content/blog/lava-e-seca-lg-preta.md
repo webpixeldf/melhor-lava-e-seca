@@ -5,7 +5,7 @@ date: "2026-08-28T01:30:40-03:00"
 category: "Guia"
 author: "Marcelo França"
 image: "/images/blog/lava-e-seca-lg-preta.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.lg.com/br/lavanderia/lava-e-seca/wd18bv2s6ba/"]
 ---
@@ -32,4 +32,4 @@ Para escolher o porte adequado, consulte o [guia de capacidade e instalação](/
 
 ## Referências consultadas
 
-- [LG — WD18BV2S6BA Black Inox](https://www.lg.com/br/lavanderia/lava-e-seca/wd18bv2s6ba/)
+- [LG. WD18BV2S6BA Black Inox](https://www.lg.com/br/lavanderia/lava-e-seca/wd18bv2s6ba/)

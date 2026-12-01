@@ -7,7 +7,7 @@ tags: ["garantia midea lava e seca", "garantia de fábrica", "assistência Midea
 author: "Marcelo França"
 keywords: ["garantia midea lava e seca", "garantia de fábrica", "assistência Midea", "rede autorizada", "prazo de garantia", "garantia estendida"]
 image: "/images/blog/garantia-midea-lava-e-seca.webp"
-updated: "2026-12-01T14:08:41Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
 A garantia Midea lava e seca cobre defeitos de fabricação por um período que varia conforme o modelo, mas o prazo padrão é de 12 meses. Se você está pesquisando antes de comprar ou já tem uma máquina em casa, vale entender exatamente o que está coberto, o que anula a garantia e como acionar o suporte sem dor de cabeça.
@@ -20,7 +20,7 @@ A cobertura de fábrica para lavadoras Midea é de um ano, como manda o Código 
 
 O prazo de um ano já resolve bastante coisa, mas é bom saber exatamente o que ele cobre antes de contar com sorte. Defeitos de fabricação e problemas elétricos internos entram na garantia tranquilamente.
 
-O que costuma ficar de fora são danos por mau uso, instalação errada e as vezes até queda de energia — nesse caso, só um protetor de surto salva.
+O que costuma ficar de fora são danos por mau uso, instalação errada e as vezes até queda de energia, nesse caso, só um protetor de surto salva.
 
 ### O papel da nota fiscal na garantia
 
@@ -32,9 +32,9 @@ A confusão com a cobertura geralmente nasce de um detalhe simples: o que a lei 
 
 A primeira é legal, de 90 dias, que vale para qualquer defeito de fabricação. A segunda é contratual, estendida para completar um ano, e é onde mora a maioria dos mal-entendidos.
 
-### O que a fábrica realmente cobre
+### O que a fábrica cobre
 
-Defeito de motor, problemas na eletrônica, vazamento por peça com falha — tudo isso entra na cobertura. Mas tem pegadinha: o desgaste natural não está incluído. Borracha da porta que ressecou, filtro entupido por mau uso, mangueira que estourou por pressão — isso cai no colo do dono.
+Defeito de motor, problemas na eletrônica, vazamento por peça com falha, tudo isso entra na cobertura. Mas tem pegadinha: o desgaste natural não está incluído. Borracha da porta que ressecou, filtro entupido por mau uso, mangueira que estourou por pressão, isso cai no colo do dono.
 
 A assistência autorizada segue um manual da fabricante. O técnico avalia a máquina e decide se o defeito é de fábrica ou de uso. E é aí que a nota fiscal vira seu melhor amigo. Sem ela, o prazo começa a contar da data de fabricação, que pode ser meses antes da sua compra. Com o documento em mãos, o relógio começa no dia que você pagou.
 
@@ -44,7 +44,7 @@ Descobriu que precisa acionar a garantia da sua lavadora? Respira, que o process
 
 1. **Localize a nota fiscal antes de qualquer coisa.** Ela é o documento que abre todas as portas. Sem ela, a assistência pode até atender, mas o processo fica mais lento e burocrático. Tire uma foto legível do documento e guarde no celular, além do papel físico.
 
-2. **Confira o prazo de cobertura no site oficial da Midea.** A garantia de fábrica segue o padrão de um ano, mas alguns componentes específicos podem ter condições diferentes. Olhe o manual da sua máquina — lá tem um quadro resumo que mostra exatamente o que cobre e por quanto tempo. Se o manual sumiu, o site da fabricante tem essa informação.
+2. **Confira o prazo de cobertura no site oficial da Midea.** A garantia de fábrica segue o padrão de um ano, mas alguns componentes específicos podem ter condições diferentes. Olhe o manual da sua máquina, lá tem um quadro resumo que mostra exatamente o que cobre e por quanto tempo. Se o manual sumiu, o site da fabricante tem essa informação.
 
 3. **Anote o modelo e o número de série da lavadora.** Esses dados ficam na etiqueta atrás ou na lateral da máquina. Com eles em mãos, você agiliza o atendimento e evita idas e vindas. Anote também quando o defeito apareceu e como ele se manifesta: barulho, vazamento, erro no painel. Quanto mais detalhe, melhor pro técnico entender o caso antes mesmo de te visitar.
 
@@ -64,15 +64,15 @@ Outro ponto que surpreende: se você chamar um técnico não autorizado para um 
 
 Entupimento por excesso de sabão, moeda esquecida no bolso ou um sutiã com bojo que travou o tambor? Isso é mau uso, não defeito de fábrica. A visita técnica sai do seu bolso, e o valor varia conforme a região.
 
-Por isso a nota fiscal é tão importante. Ela prova quando a compra aconteceu, e sem ela a assistência pode contar o prazo pela data de fabricação — o que quase sempre reduz o tempo de cobertura. Guarde a nota junto com o manual, longe de umidade.
+Por isso a nota fiscal é tão importante. Ela prova quando a compra aconteceu, e sem ela a assistência pode contar o prazo pela data de fabricação, o que quase sempre reduz o tempo de cobertura. Guarde a nota junto com o manual, longe de umidade.
 
 ### Consertar com as próprias mãos
 
-Abrir o painel da lavadora pra "dar uma olhada" é o erro mais caro que existe. Qualquer sinal de violação — um parafuso arranhado, um lacre quebrado — pode ser usado como justificativa pra negar a cobertura. E olha que a parafusadeira em casa quase nunca resolve o problema, só adia a visita do técnico.
+Abrir o painel da lavadora pra "dar uma olhada" é o erro mais caro que existe. Qualquer sinal de violação, um parafuso arranhado, um lacre quebrado, pode ser usado como justificativa pra negar a cobertura. E olha que a parafusadeira em casa quase nunca resolve o problema, só adia a visita do técnico.
 
 ### Jogar a nota fiscal fora
 
-Sem o documento, a fabricante não tem como provar quando a compra aconteceu. Resultado: o prazo de garantia pode começar a contar pela data de fabricação do aparelho, não pela sua compra. Guarde a nota no mesmo lugar do manual — de preferência, digitalizada também.
+Sem o documento, a fabricante não tem como provar quando a compra aconteceu. Resultado: o prazo de garantia pode começar a contar pela data de fabricação do aparelho, não pela sua compra. Guarde a nota no mesmo lugar do manual, de preferência, digitalizada também.
 
 ### Chamar o primeiro técnico do Google
 

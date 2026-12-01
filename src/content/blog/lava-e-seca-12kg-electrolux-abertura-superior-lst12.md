@@ -5,7 +5,7 @@ date: "2026-08-23T17:33:42-03:00"
 category: "Guia"
 author: "Marcelo França"
 image: "/images/blog/lava-e-seca-12kg-electrolux-abertura-superior-lst12.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://api.electrolux-medialibrary.com/asset/5cc848a7-c42b-4b90-979d-a7023357570e/E4RM3Q/ef3abc24-0202-4993-8ccb-6d499481a056/ORIGINAL/ef3abc24-0202-4993-8ccb-6d499481a056.pdf"]
 ---
@@ -32,4 +32,4 @@ Verifique o estado do produto, histórico, funcionamento e condições de transp
 
 ## Referências consultadas
 
-- [Electrolux — manual LST12](https://api.electrolux-medialibrary.com/asset/5cc848a7-c42b-4b90-979d-a7023357570e/E4RM3Q/ef3abc24-0202-4993-8ccb-6d499481a056/ORIGINAL/ef3abc24-0202-4993-8ccb-6d499481a056.pdf)
+- [Electrolux, manual LST12](https://api.electrolux-medialibrary.com/asset/5cc848a7-c42b-4b90-979d-a7023357570e/E4RM3Q/ef3abc24-0202-4993-8ccb-6d499481a056/ORIGINAL/ef3abc24-0202-4993-8ccb-6d499481a056.pdf)

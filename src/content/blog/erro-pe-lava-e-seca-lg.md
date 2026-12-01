@@ -7,18 +7,18 @@ tags: ["erro pe lava e seca lg", "código PE", "sensor de nível de água", "pre
 author: "Marcelo França"
 keywords: ["erro pe lava e seca lg", "código PE", "sensor de nível de água", "pressostato", "placa eletrônica", "manutenção LG"]
 image: "/images/blog/erro-pe-lava-e-seca-lg.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
 Tem coisa mais frustrante do que colocar a roupa pra lavar, esperar a máquina terminar o ciclo e, na hora de tirar a peça, encontrar ela ensopada e cheirando mal? Esse é o custo real de ignorar o erro pe lava e seca lg: o tempo perdido, o dinheiro gasto com novo sabão e amaciante para refazer a lavagem, e a peça querida que pode até mofar se ficar esquecida no cesto.
 
 A boa notícia (e o que você vai descobrir aqui) é que esse código na tela nem sempre significa uma tragédia. Na maioria das vezes, é um problema de manutenção simples ou até um obstáculo bobo no sistema do aparelho.
 
-Neste guia, vou direto ao ponto: mostro as causas mais comuns para o erro, o passo a passo para destravar a situação em casa e quando vale a pena chamar um técnico. Dá pra resolver uma parte dos casos sem desespero nem gasto extra — e é exatamente isso que você vai aprender agora.
+Neste guia, vou direto ao ponto: mostro as causas mais comuns para o erro, o passo a passo para destravar a situação em casa e quando vale a pena chamar um técnico. Dá pra resolver uma parte dos casos sem desespero nem gasto extra, e é exatamente isso que você vai aprender agora.
 
 ## Erro pe lava e seca LG: o que causa
 
-O sensor de nível de água, também chamado de pressostato, trabalha medindo a pressão dentro do tambor. Quando ele identifica que o nível não bate com o esperado — seja por mangueira entupida, seja por espuma demais — o sistema trava e mostra o erro no display.
+O sensor de nível de água, também chamado de pressostato, trabalha medindo a pressão dentro do tambor. Quando ele identifica que o nível não bate com o esperado, seja por mangueira entupida, seja por espuma demais, o sistema trava e mostra o erro no display.
 
 ### Problemas elétricos e de conexão
 
@@ -60,7 +60,7 @@ Antes de sair desmontando qualquer coisa, vale seguir uma ordem lógica. A maior
 
 1. **Acesse o modo de autoteste da lavadora.** Segure os botões de temperatura e centrifugação ao mesmo tempo, por três segundos, com a máquina ligada. Cada modelo tem uma combinação específica, então confira no manual. Esse teste mostra exatamente qual componente falhou.
 
-2. **Observe o código no display depois do autoteste.** Se ele apontar problema no pressostato, o componente provavelmente precisa de troca. Nesse caso, chame a assistência técnica autorizada — mexer na parte elétrica sem experiência pode causar dano maior na placa.
+2. **Observe o código no display depois do autoteste.** Se ele apontar problema no pressostato, o componente provavelmente precisa de troca. Nesse caso, chame a assistência técnica autorizada, mexer na parte elétrica sem experiência pode causar dano maior na placa.
 
 ## Quando chamar a assistência técnica
 
@@ -78,7 +78,7 @@ Chame um técnico credenciado da LG. Ele tem o manual e as peças originais, e o
 
 Dá pra reduzir muito as chances de ver esse erro de novo. A rotina mais simples: limpe o filtro e a gaveta de sabão uma vez por mês. Resíduo de amaciante acumulado é um prato cheio pra sujeira entupir a mangueira do pressostato.
 
-Outro hábito que salva: deixe a porta da máquina entreaberta depois do ciclo. Isso evita mofo e bolor, que com o tempo interferem na leitura do sensor de nível de água. E use o sabão na medida certa — excesso de espuma engana o equipamento e força a placa eletrônica a trabalhar errado.
+Outro hábito que salva: deixe a porta da máquina entreaberta depois do ciclo. Isso evita mofo e bolor, que com o tempo interferem na leitura do sensor de nível de água. E use o sabão na medida certa, excesso de espuma engana o equipamento e força a placa eletrônica a trabalhar errado.
 
 ### Rotina de manutenção preventiva
 

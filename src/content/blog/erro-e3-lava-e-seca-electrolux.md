@@ -7,14 +7,14 @@ tags: ["erro e3 lava e seca electrolux", "código E3", "sensor de nível", "exce
 author: "Marcelo França"
 keywords: ["erro e3 lava e seca electrolux", "código E3", "sensor de nível", "excesso de água", "placa eletrônica", "manutenção Electrolux"]
 image: "/images/blog/erro-e3-lava-e-seca-electrolux.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
 Muita gente acredita que o erro E3 na lava e seca é sentença de morte para o aparelho, ou que só um técnico caro resolve. Mas a verdade é bem diferente: na maioria das vezes, o problema está em algo simples, como um filtro entupido ou uma mangueira torcida.
 
-O erro e3 lava e seca electrolux indica uma falha na drenagem da água, e ignorar isso pode até danificar a bomba. Aqui você vai ver o passo a passo para diagnosticar sozinho, as causas mais comuns e quando realmente vale a pena chamar um profissional.
+O erro e3 lava e seca electrolux indica uma falha na drenagem da água, e ignorar isso pode até danificar a bomba. Aqui você vai ver o passo a passo para diagnosticar sozinho, as causas mais comuns e quando vale a pena chamar um profissional.
 
-Não precisa se desesperar nem sair comprando peça nova às cegas. Com um pouco de paciência e as orientações certas, você pode resolver sem dor de cabeça — ou pelo menos chegar no técnico sabendo exatamente o que dizer.
+Não precisa se desesperar nem sair comprando peça nova às cegas. Com um pouco de paciência e as orientações certas, você pode resolver sem dor de cabeça, ou pelo menos chegar no técnico sabendo exatamente o que dizer.
 
 ## Erro e3 lava e seca Electrolux: o que causa
 
@@ -28,7 +28,7 @@ O resultado é exatamente esse erro.
 
 Outra possibilidade, também ligada ao excesso de água, é a mangueira de drenagem dobrada ou mal encaixada. Se ela estiver estrangulada, a bomba não consegue expulsar a água no tempo certo, e o sistema entende que algo está errado.
 
-Vale checar também se o filtro da bomba não está cheio de fiapos — isso é mais comum do que parece e costuma resolver o problema sem precisar de técnico.
+Vale checar também se o filtro da bomba não está cheio de fiapos, isso é mais comum do que parece e costuma resolver o problema sem precisar de técnico.
 
 ### Quando a placa eletrônica entra na história
 
@@ -42,7 +42,7 @@ Antes de desmontar qualquer coisa, observe o comportamento da máquina. O erro e
 
 ### Teste rápido da mangueira
 
-Olhe a parte de trás do aparelho. Mangueira de saída dobrada ou com curva fechada é uma das causas mais simples — e nem precisa de ferramenta pra resolver. Afaste a lava e seca da parede com cuidado e veja se o cano está esticado.
+Olhe a parte de trás do aparelho. Mangueira de saída dobrada ou com curva fechada é uma das causas mais simples, e nem precisa de ferramenta pra resolver. Afaste a lava e seca da parede com cuidado e veja se o cano está esticado.
 
 Aproveite e confira se a ponta não está mergulhada dentro do cano de esgoto; ela precisa ficar suspensa, em altura adequada.
 
@@ -77,7 +77,7 @@ Insistir em desmontar a máquina às cegas pode custar caro. Um parafuso solto n
 
 ### O risco de mexer na placa eletrônica
 
-A placa é o cérebro do aparelho. Mexer nela sem conhecimento de eletrônica é loteria — e das ruins. Um curto-circuito simples transforma um conserto de R$ 200 num prejuízo de meio aparelho novo.
+A placa é o cérebro do aparelho. Mexer nela sem conhecimento de eletrônica é loteria, e das ruins. Um curto-circuito simples transforma um conserto de R$ 200 num prejuízo de meio aparelho novo.
 
 Quando a lava e seca repete o erro mesmo depois da limpeza básica, a falha provavelmente está na parte elétrica ou no sensor de nível em si. Isso exige multímetro, peça de reposição e experiência.
 
@@ -87,7 +87,7 @@ Nessa hora, chame a assistência técnica autorizada. É mais barato pagar a vis
 
 Dá pra evitar a dor de cabeça com uma checagem rápida a cada dois ou três meses. Olha só: limpar o filtro da mangueira de drenagem é um hábito de cinco minutos que evita boa parte dos sustos.
 
-Enquanto isso, passa um pano úmido na borracha da porta e deixa ela secar antes de fechar — umidade acumulada atrai resíduo e, lá na frente, entope o sensor.
+Enquanto isso, passa um pano úmido na borracha da porta e deixa ela secar antes de fechar, umidade acumulada atrai resíduo e, lá na frente, entope o sensor.
 
 ### O que observar no dia a dia
 
@@ -95,7 +95,7 @@ Fique de ouvido no barulho da bomba quando o ciclo escoa. Se ela começa a ronca
 
 ### Quando chamar o profissional
 
-Se a manutenção preventiva virou rotina e o problema insiste, não force. Esse tipo de lavadora tem componentes delicados, e o conserto caseiro mal feito sai mais caro. Assistência técnica autorizada resolve na primeira visita — e te ensina a cuidar melhor do aparelho.
+Se a manutenção preventiva virou rotina e o problema insiste, não force. Esse tipo de lavadora tem componentes delicados, e o conserto caseiro mal feito sai mais caro. Assistência técnica autorizada resolve na primeira visita, e te ensina a cuidar melhor do aparelho.
 
 ### Posso usar a lava e seca normalmente depois de um reset?
 

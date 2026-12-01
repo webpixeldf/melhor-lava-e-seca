@@ -5,7 +5,7 @@ date: "2026-07-27T23:48:54-03:00"
 category: "Review"
 author: "Marcelo França"
 image: "/images/blog/samsung-lava-e-seca-wd11m-e-boa.webp"
-updated: "2026-12-01T14:08:41Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.samsung.com/br/support/model/WD11M4473PW/AZ/"]
 ---
@@ -40,6 +40,6 @@ Sim, como candidata a comparação se a capacidade de secagem e a instalação a
 
 ## Referências consultadas
 
-- [Samsung — ficha ou manual do modelo](https://www.samsung.com/br/support/model/WD11M4473PW/AZ/)
+- [Samsung, ficha ou manual do modelo](https://www.samsung.com/br/support/model/WD11M4473PW/AZ/)
 
 Se você ainda compara marcas, o [artigo sobre marcas de lava e seca](/blog/melhores-marca-de-lava-e-seca/) explica como fazer essa comparação sem generalizar.

@@ -7,12 +7,12 @@ tags: ["erro oc lava e seca samsung", "código OC", "excesso de água", "sensor 
 author: "Marcelo França"
 keywords: ["erro oc lava e seca samsung", "código OC", "excesso de água", "sensor de nível", "transbordamento", "válvula de entrada"]
 image: "/images/blog/erro-oc-lava-e-seca-samsung.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
 O erro OC na lava e seca Samsung é um problema de drenagem: a máquina para o ciclo porque a água não está saindo rápido o suficiente.
 
-Esse código aparece no display quando há excesso de espuma, obstrução no filtro ou na mangueira de saída. Na prática, a lava e seca entende que há água demais no tambor — e o que era pra ser uma lavagem tranquila vira uma parada inesperada no meio da rotina.
+Esse código aparece no display quando há excesso de espuma, obstrução no filtro ou na mangueira de saída. Na prática, a lava e seca entende que há água demais no tambor, e o que era pra ser uma lavagem tranquila vira uma parada inesperada no meio da rotina.
 
 Neste artigo, vou explicar as causas mais comuns desse erro, como identificar cada uma (sem precisar desmontar nada) e o passo a passo pra resolver em casa, na maioria das vezes.
 
@@ -46,11 +46,11 @@ Escute o barulho da bomba enquanto ela tenta esvaziar o tambor. Um zumbido abafa
 
 Desligue a lavadora e observe o nível da água no tambor. Se ela permanece alta mesmo após o ciclo de drenagem, o entupimento está no caminho do filtro. Mas se o nível baixa sozinho, devagar, desconfie da válvula de entrada deixando passar água sem necessidade.
 
-Nesse caso, vale repetir o ciclo uma vez — às vezes é só um soluço eletrônico. Se o erro oc lava e seca Samsung persistir no segundo teste, o caminho é partir para a manutenção prática, que mostro a seguir.
+Nesse caso, vale repetir o ciclo uma vez, às vezes é só um soluço eletrônico. Se o erro oc lava e seca Samsung persistir no segundo teste, o caminho é partir para a manutenção prática, que mostro a seguir.
 
 ## Erro oc lava e seca Samsung: como resolver passo a passo
 
-Agora vamos colocar a mão na massa. Siga na ordem, do mais simples pro mais trabalhoso — na maioria dos casos, você resolve nos dois primeiros passos.
+Agora vamos colocar a mão na massa. Siga na ordem, do mais simples pro mais trabalhoso, na maioria dos casos, você resolve nos dois primeiros passos.
 
 ### Comece pelo básico: filtro e mangueira
 
@@ -64,11 +64,11 @@ Agora vamos colocar a mão na massa. Siga na ordem, do mais simples pro mais tra
 
 4. **Faça um reset de fábrica pelo painel.** Desligue a lava e seca na tomada e aguarde uns 15 minutos. Depois, mantenha pressionados os botões de temperatura e centrifugação ao mesmo tempo por três segundos, religue a tomada e ligue a máquina. Isso zera falhas eletrônicas temporárias.
 
-5. **Cheque o sensor de nível, se o erro persistir.** Ele fica no topo do tambor, geralmente atrás do painel superior. Procure por uma mangueirinha fina conectada a ele — se estiver solta ou com resíduos, o sensor não mede a água direito e a máquina enche além da conta. Limpe a mangueirinha com um arame fino e reconecte.
+5. **Cheque o sensor de nível, se o erro persistir.** Ele fica no topo do tambor, geralmente atrás do painel superior. Procure por uma mangueirinha fina conectada a ele, se estiver solta ou com resíduos, o sensor não mede a água direito e a máquina enche além da conta. Limpe a mangueirinha com um arame fino e reconecte.
 
 6. **Inspecione a válvula de entrada de água.** Ela fica onde a mangueira da torneira se conecta à máquina. Feche o registro, desrosqueie a mangueira e veja se a tela da válvula está entupida com areia ou calcário. Limpe com escova de dentes e remonte.
 
-Se nenhum desses passos resolver, o problema pode ser a bomba de drenagem ou a placa eletrônica. Nesse caso, chame a assistência técnica autorizada — mexer na parte elétrica sem conhecimento pode danificar componentes caros.
+Se nenhum desses passos resolver, o problema pode ser a bomba de drenagem ou a placa eletrônica. Nesse caso, chame a assistência técnica autorizada, mexer na parte elétrica sem conhecimento pode danificar componentes caros.
 
 ## Quando chamar a assistência técnica
 
@@ -84,13 +84,13 @@ Um técnico com equipamento de diagnóstico identifica em minutos se o problema 
 
 ### Como evitar que aconteça de novo
 
-A boa notícia? Prevenir o erro oc é mais simples do que parece. A rotina que eu recomendo é checar o filtro de fiapos uma vez por mês, mesmo que a máquina não esteja dando sinal de problema. Isso porque o acúmulo de pelos e fiapos é silencioso — você só vai notar quando a drenagem começar a sofrer.
+A boa notícia? Prevenir o erro oc é mais simples do que parece. A rotina que eu recomendo é checar o filtro de fiapos uma vez por mês, mesmo que a máquina não esteja dando sinal de problema. Isso porque o acúmulo de pelos e fiapos é silencioso, você só vai notar quando a drenagem começar a sofrer.
 
-Além do filtro, vale observar a mangueira de drenagem a cada dois ou três meses. Se ela estiver torcida, amassada ou com dobra, a água tem dificuldade pra sair — e o sensor entende isso como um possível transbordamento.
+Além do filtro, vale observar a mangueira de drenagem a cada dois ou três meses. Se ela estiver torcida, amassada ou com dobra, a água tem dificuldade pra sair, e o sensor entende isso como um possível transbordamento.
 
 Outra dica: use o sabão na medida certa. Excesso de espuma confunde os sensores de nível d'água, que passam a medir algo que não é só água. Se você usa a máquina quase todo dia, uma limpeza rápida do compartimento de sabão a cada quinze dias também ajuda a evitar resíduos que entopem as mangueiras.
 
-Com essa rotina, o erro oc lava e seca Samsung perde espaço na sua vida — e você ganha tranquilidade.
+Com essa rotina, o erro oc lava e seca Samsung perde espaço na sua vida, e você ganha tranquilidade.
 
 ### Quanto custa o conserto do erro oc?
 
@@ -98,7 +98,7 @@ O valor varia bastante conforme o diagnóstico. Trocar o sensor de nível é um 
 
 ### Posso continuar usando a máquina normalmente?
 
-Evite. Cada ciclo com drenagem falha força a bomba além do limite. Se o problema for o sensor de nível, a lavadora pode encher demais e molhar o chão — ou pior, queimar componentes internos.
+Evite. Cada ciclo com drenagem falha força a bomba além do limite. Se o problema for o sensor de nível, a lavadora pode encher demais e molhar o chão, ou pior, queimar componentes internos.
 
 ### O erro oc aparece só na secagem?
 

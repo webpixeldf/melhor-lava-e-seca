@@ -7,10 +7,10 @@ tags: ["erro ie lava e seca electrolux", "código IE", "entrada de água", "mang
 author: "Marcelo França"
 keywords: ["erro ie lava e seca electrolux", "código IE", "entrada de água", "mangueira", "válvula de entrada", "pressão da água"]
 image: "/images/blog/erro-ie-lava-e-seca-electrolux.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
-Lá pelas nove da noite, com a cesta de roupa na mão, apertei o botão da lava e seca e a máquina simplesmente travou no painel, piscando as letras "IE". Aquele código pequeno no display foi suficiente pra transformar a rotina num quebra-cabeça.
+Lá pelas nove da noite, com a cesta de roupa na mão, apertei o botão da lava e seca e a máquina travou no painel, piscando as letras "IE". Aquele código pequeno no display foi suficiente pra transformar a rotina num quebra-cabeça.
 
 Quem já passou por isso sabe: o erro ie lava e seca electrolux costuma aparecer sem aviso e derruba qualquer planejamento doméstico.
 
@@ -24,13 +24,13 @@ Esse código costuma aparecer quando a máquina não consegue puxar água pra de
 
 ### Falha na entrada de água é a causa mais comum
 
-Na maioria dos chamados técnicos, o problema começa no abastecimento. Torneira fechada, registro com pouca vazão ou mangueira dobrada já derrubam a pressão antes de chegar à válvula. Se você mudou a máquina de lugar recentemente, confira se a mangueira não ficou espremida atrás do gabinete — acontece mais do que parece.
+Na maioria dos chamados técnicos, o problema começa no abastecimento. Torneira fechada, registro com pouca vazão ou mangueira dobrada já derrubam a pressão antes de chegar à válvula. Se você mudou a máquina de lugar recentemente, confira se a mangueira não ficou espremida atrás do gabinete, acontece mais do que parece.
 
 ### Válvula e filtro de entrada
 
 Quando a água chega na lavadora, ela passa por um filtro na conexão da mangueira. Com o tempo, resíduos de calcário e areia entopem essa telinha, e aí nem com pressão boa a máquina abastece direito. Outro suspeito é a válvula solenoide, que pode travar aberta ou fechada.
 
-Dá pra testar: desligue a máquina, tire a mangueira e inspecione o filtro — se estiver escuro ou com grude, a limpeza resolve na maioria dos casos.
+Dá pra testar: desligue a máquina, tire a mangueira e inspecione o filtro, se estiver escuro ou com grude, a limpeza resolve na maioria dos casos.
 
 Antes de chamar um técnico, vale tentar o reset: desligue a máquina da tomada, aguarde uns 15 minutos e religue. Se o código voltar, o problema é físico, não eletrônico.
 
@@ -40,13 +40,13 @@ Antes de sair desmontando a máquina, observe o que ela faz quando você inicia 
 
 #### O teste da torneira e da mangueira
 
-Feche a torneira, desconecte a mangueira da parede e abra a água com força num balde. O fluxo precisa sair firme, sem gotejar. Se a vazão estiver fraca, o problema pode estar no registro ou no encanamento da casa — e aí a lava e seca não tem culpa.
+Feche a torneira, desconecte a mangueira da parede e abra a água com força num balde. O fluxo precisa sair firme, sem gotejar. Se a vazão estiver fraca, o problema pode estar no registro ou no encanamento da casa, e aí a lava e seca não tem culpa.
 
 Muita gente descobre nesse teste que o filtro de entrada está entupido com areia ou resíduos.
 
 #### Verificando o filtro e a válvula
 
-Localize a telinha na conexão da mangueira, do lado da máquina. Com uma escova macia, limpe sem usar produtos abrasivos. Se o fluxo da torneira está ótimo e mesmo assim o erro persiste, a suspeita cai na válvula de entrada, que pode ter travado ou queimado — um teste rápido com multímetro confirma.
+Localize a telinha na conexão da mangueira, do lado da máquina. Com uma escova macia, limpe sem usar produtos abrasivos. Se o fluxo da torneira está ótimo e mesmo assim o erro persiste, a suspeita cai na válvula de entrada, que pode ter travado ou queimado, um teste rápido com multímetro confirma.
 
 O abastecimento é a causa em 80% dos casos desse tipo de lavadora.
 
@@ -72,7 +72,7 @@ Vou te guiar por um roteiro direto, do mais simples ao mais trabalhoso. Cada pas
 
 6. **Faça um novo reset após a limpeza.** Desligue da tomada, aguarde 20 minutos e religue. Isso zera o erro gravado na eletrônica e força a máquina a refazer a leitura da pressão. Se o código voltar exatamente no mesmo ponto do ciclo, o problema é mecânico.
 
-7. **Rode um programa de aquecimento, como algodão a 60 graus.** Se a água entra normal mas o erro aparece só quando o ciclo esquenta, desconfie do sensor de temperatura — nesse caso, o técnico vai precisar medir a resistência com multímetro.
+7. **Rode um programa de aquecimento, como algodão a 60 graus.** Se a água entra normal mas o erro aparece só quando o ciclo esquenta, desconfie do sensor de temperatura, nesse caso, o técnico vai precisar medir a resistência com multímetro.
 
 ## A hora de parar e chamar um técnico
 
@@ -80,15 +80,15 @@ Agora é o momento de ser honesto com você: existe um limite claro entre o que 
 
 ### Quando o problema é interno
 
-Aqui entra o que eu não recomendo tentar: a válvula de entrada de água. Ela fica dentro da carcaça e pode estar com a bobina queimada ou o diafragma travado — coisas que exigem teste com multímetro e peça de reposição original. Mexer nela sem experiência arrisca danificar a placa eletrônica, e aí o conserto fica bem mais salgado.
+Aqui entra o que eu não recomendo tentar: a válvula de entrada de água. Ela fica dentro da carcaça e pode estar com a bobina queimada ou o diafragma travado, coisas que exigem teste com multímetro e peça de reposição original. Mexer nela sem experiência arrisca danificar a placa eletrônica, e aí o conserto fica bem mais salgado.
 
-Outro sinal de que é hora de desistir: se a lavadora nem sinaliza mais o código, mas também não enche o cesto e faz aquele barulho de motor forçando, pare. Pode ser a bomba ou o pressostato — componentes internos que precisam de diagnóstico profissional.
+Outro sinal de que é hora de desistir: se a lavadora nem sinaliza mais o código, mas também não enche o cesto e faz aquele barulho de motor forçando, pare. Pode ser a bomba ou o pressostato, componentes internos que precisam de diagnóstico profissional.
 
 Chamar um técnico credenciado sai mais barato do que pagar dois consertos depois de uma gambiarra que deu errado.
 
 ### Um filtro limpo evita 80% das dores de cabeça
 
-A telinha que fica na conexão da mangueira acumula sujeirinha com o tempo — areia, ferrugem do encanamento, aquela água meio amarelada de caixa antiga. O resultado? O fluxo diminui devagar e, quando menos espera, o código aparece de novo.
+A telinha que fica na conexão da mangueira acumula sujeirinha com o tempo, areia, ferrugem do encanamento, aquela água meio amarelada de caixa antiga. O resultado? O fluxo diminui devagar e, quando menos espera, o código aparece de novo.
 
 Minha sugestão é criar o hábito de inspecionar esse filtro a cada dois meses. Leva cinco minutos: desrosqueia a mangueira, limpa a telinha com uma escovinha e água corrente. Se você mora em região com água muito calcária, vale reduzir pra uma vez por mês.
 
@@ -100,7 +100,7 @@ Não é obrigatório. A pressão da água fica contida na mangueira e na válvul
 
 ### O erro ie pode aparecer em qualquer ciclo?
 
-Sim. Se a entrada de água estiver comprometida, tanto o ciclo de lavar quanto o de secar podem ser interrompidos — afinal, a secagem também depende da água pro resfriamento. O tratamento é o mesmo em todos os casos.
+Sim. Se a entrada de água estiver comprometida, tanto o ciclo de lavar quanto o de secar podem ser interrompidos, afinal, a secagem também depende da água pro resfriamento. O tratamento é o mesmo em todos os casos.
 
 ### Água quente pode causar o erro ie?
 
@@ -112,7 +112,7 @@ Só se ela estiver ressecada, torta ou com vazamento. Mangueira em bom estado n�
 
 ### Depois do reset, o código some mas volta. E agora?
 
-O reset só limpa a memória temporária. Se a falha retorna, é sinal de que o abastecimento ou a válvula têm um defeito físico — aí o técnico resolve com mais segurança.
+O reset só limpa a memória temporária. Se a falha retorna, é sinal de que o abastecimento ou a válvula têm um defeito físico, aí o técnico resolve com mais segurança.
 
 Na dúvida sobre qual modelo compensa, o [ranking de lava e seca atualizado](/) ajuda a fechar a escolha.
 

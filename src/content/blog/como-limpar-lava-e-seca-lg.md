@@ -7,10 +7,10 @@ tags: ["como limpar lava e seca lg", "limpar lava e seca lg", "painel da lava e 
 author: "Marcelo França"
 keywords: ["como limpar lava e seca lg", "limpar lava e seca lg", "painel da lava e seca", "programas de lavagem", "ciclo de secagem", "lavagem delicada"]
 image: "/images/blog/como-limpar-lava-e-seca-lg.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
-Mau cheiro na roupa, borra de sabão no tambor, ciclo que nunca termina. É isso que a gente colhe quando a máquina nunca vê uma limpeza de verdade — e o pior: a peça que você ia vestir pro trabalho acaba indo pra máquina de novo, não pro seu corpo.
+Mau cheiro na roupa, borra de sabão no tambor, ciclo que nunca termina. É isso que a gente colhe quando a máquina nunca vê uma limpeza de verdade, e o pior: a peça que você ia vestir pro trabalho acaba indo pra máquina de novo, não pro seu corpo.
 
 Manutenção atrasada vira roupa estragada e tempo perdido, sem falar no dinheiro jogado fora com produtos que só mascaram o problema.
 
@@ -18,7 +18,7 @@ Dá pra reverter esse quadro com um passo a passo simples. Aqui você vai ver co
 
 ## Como limpar lava e seca LG: o que você vai precisar
 
-Antes de meter a mão na massa, separa o material. Nada de começar e descobrir no meio do processo que faltou item — isso so prolonga o serviço.
+Antes de meter a mão na massa, separa o material. Nada de começar e descobrir no meio do processo que faltou item, isso so prolonga o serviço.
 
 ### Checklist do necessário
 
@@ -29,41 +29,41 @@ Antes de meter a mão na massa, separa o material. Nada de começar e descobrir 
 - Bicarbonato de sodio (opcional, ajuda em manchas teimosas)
 - Luvas de borracha para proteger as mãos
 - Espaço ao redor da máquina: ela precisa ser afastada da parede pra você alcancar a mangueira e o filtro
-- Acesso fácil a tomada e ao registro de água — desliga tudo antes de começar
+- Acesso fácil a tomada e ao registro de água, desliga tudo antes de começar
 
 O processo todo leva algo entre 40 minutos e uma hora, dependendo do estado da sua máquina. Se tiver alguem pra ajudar a puxar o eletrodomestico, ótimo; sozinho também da, mas vai com calma pra não forcar as costas.
 
 Uma dica: deixa o manual do fabricante por perto. Cada modelo tem particularidade no acesso ao filtro e ao dispenser, e o folheto tira dúvida na hora sem você precisar adivinhar.
 
-Também vale conferir se a garantia cobre a limpeza ou se chamar um técnico sai mais em conta — as vezes o que você quer resolver com pano e água e caso de assistência.
+Também vale conferir se a garantia cobre a limpeza ou se chamar um técnico sai mais em conta, as vezes o que você quer resolver com pano e água e caso de assistência.
 
 ## Como limpar lava e seca LG: passo a passo
 
-O processo é mais simples do que parece, e você não precisa desmontar nada. Siga a ordem certa que o resultado aparece — e o cheiro de mofo vai embora de vez.
+O processo é mais simples do que parece, e você não precisa desmontar nada. Siga a ordem certa que o resultado aparece, e o cheiro de mofo vai embora de vez.
 
 1. **Limpe o dispenser de sabão e amaciante.** Puxe a gaveta até o fim e veja se tem um clipe ou botão de liberação na parte de trás. Enxágue em água corrente na pia e use uma escovinha de dentes velha para tirar o acúmulo de produto. Enquanto ela seca, aproveita pra limpar o compartimento vazio com um pano úmido.
 
-2. **Passe um pano na borracha da porta.** Abra o tambor e puxe a borracha com cuidado — ela é sanfonada e esconde umidade. Use um pano com água morna e detergente neutro, ou vinagre diluído, e seque bem. Ali costuma ficar fiapo, fio de cabelo e às vezes até moeda esquecida no bolso.
+2. **Passe um pano na borracha da porta.** Abra o tambor e puxe a borracha com cuidado, ela é sanfonada e esconde umidade. Use um pano com água morna e detergente neutro, ou vinagre diluído, e seque bem. Ali costuma ficar fiapo, fio de cabelo e às vezes até moeda esquecida no bolso.
 
-3. **Selecione o ciclo de limpeza do tambor.** A maioria das lava e seca LG tem um programa específico, que pode se chamar "Limpeza do Cesto" ou "Higienizar". Se o seu modelo não tiver, escolha o ciclo algodão com água quente, sem roupa e sem produto. Deixe rodar vazio até o fim — isso lava por dentro o que você não alcança na mão.
+3. **Selecione o ciclo de limpeza do tambor.** A maioria das lava e seca LG tem um programa específico, que pode se chamar "Limpeza do Cesto" ou "Higienizar". Se o seu modelo não tiver, escolha o ciclo algodão com água quente, sem roupa e sem produto. Deixe rodar vazio até o fim, isso lava por dentro o que você não alcança na mão.
 
 4. **Limpe o filtro de fiapos da secagem.** Ele fica na parte de baixo da máquina, atrás de uma tampinha, ou dentro do tambor, dependendo do modelo. Abra, retire o fiapo acumulado e passe na água corrente. Um filtro entupido é a causa mais comum de roupa saindo úmida demais e de ciclo de secagem demorando mais que o normal.
 
 5. **Verifique a mangueira de drenagem no ralo.** Desconecte a mangueira do ponto de esgoto e confira se não tem obstrução. Se encontrar algo, você consegue empurrar com um arame ou limpar com água pressurizada. Isso evita que a água fique parada no sistema e gere aquele odor que volta mesmo depois de limpar tudo.
 
-6. **Deixe a porta entreaberta ao final.** Depois do ciclo de limpeza, tire o excesso de umidade com um pano seco e deixe a porta encostada, não totalmente fechada. Isso vale pra todo mundo que usa esse tipo de lavadora — a vedação é boa demais e, fechada, ela não respira.
+6. **Deixe a porta entreaberta ao final.** Depois do ciclo de limpeza, tire o excesso de umidade com um pano seco e deixe a porta encostada, não totalmente fechada. Isso vale pra todo mundo que usa esse tipo de lavadora, a vedação é boa demais e, fechada, ela não respira.
 
 ### Como saber se deu certo
 
 Terminou o processo? Então respira e olha o resultado antes de sair usando a máquina de novo. O primeiro sinal de que tudo funcionou é visual: o dispenser sem resíduo de sabão, a borracha da porta sem mancha escura e o tambor com cheiro neutro, não de mofo.
 
-Se você usou vinagre ou bicarbonato, aquele odor levemente ácido some depois do enxágue final — isso é normal e indica que a limpeza agiu.
+Se você usou vinagre ou bicarbonato, aquele odor levemente ácido some depois do enxágue final, isso é normal e indica que a limpeza agiu.
 
 O teste prático é melhor ainda. Pega um pano branco, umedece e passa no fundo do tambor e na dobra da borracha. Se sair sujo, a limpeza não alcançou tudo; repete só a parte que falhou. Outro teste infalível: coloca um ciclo curto de lavagem vazio, com um pouquinho de vinagre no cesto.
 
 Se no final a porta abrir sem trava presa e o painel responder normal aos toques, pode comemorar.
 
-Ah, e repara no cheiro depois do primeiro ciclo de secagem. Se sair aquele aroma de roupa passada, sem mistura de umidade, o conjunto inteiro está limpo. Caso contrário, o acúmulo pode estar no duto — aí vale consultar o manual pra ver se o filtro de fiapos da sua versão é acessível por baixo da tampa.
+Ah, e repara no cheiro depois do primeiro ciclo de secagem. Se sair aquele aroma de roupa passada, sem mistura de umidade, o conjunto inteiro está limpo. Caso contrário, o acúmulo pode estar no duto, aí vale consultar o manual pra ver se o filtro de fiapos da sua versão é acessível por baixo da tampa.
 
 Resolver isso agora evita o ciclo de secagem demorar o dobro no futuro.
 
@@ -81,7 +81,7 @@ Outra possibilidade e o filtro da bomba de drenagem. Mesmo seguindo os passos an
 
 ### A porta não abre depois do ciclo
 
-Isso pode ser normal, sabia? A trava da porta fica bloqueada enquanto a temperatura interna não baixar. Alguns modelos demoram alguns minutos depois que o programa termina. Se passou bastante tempo e continua travada, pode ser problema eletrônico no mecanismo — nesse caso, não force.
+Isso pode ser normal, sabia? A trava da porta fica bloqueada enquanto a temperatura interna não baixar. Alguns modelos demoram alguns minutos depois que o programa termina. Se passou bastante tempo e continua travada, pode ser problema eletrônico no mecanismo, nesse caso, não force.
 
 Chama um técnico autorizado e evita danificar a borracha de vedacao.
 
@@ -101,7 +101,7 @@ A consequência prática é ter que refazer o ciclo de limpeza em dobro.
 
 Outro erro comum é lotar o tambor até a tampa. O equipamento precisa de espaço pra centrifugação funcionar direito. Roupa amassada, mal lavada e ciclo que não termina: tudo culpa do excesso.
 
-E quando o ciclo trava no meio, tem gente que força a porta. A trava existe por segurança — puxar com força só quebra o mecanismo, e aí o conserto custa caro.
+E quando o ciclo trava no meio, tem gente que força a porta. A trava existe por segurança, puxar com força só quebra o mecanismo, e aí o conserto custa caro.
 
 Tem também quem ignore os programas de lavagem e use um só pra tudo. Tecido delicado na lavagem pesada encolhe, desbota e perde a forma. O ciclo de secagem tem a mesma lógica: edredom no modo rápido sai úmido e mofado.
 
@@ -113,7 +113,7 @@ O ideal é fazer uma limpeza mais pesada a cada três meses. Se você mora em re
 
 ### A porta fica travada depois do ciclo, é normal?
 
-Sim, completamente normal. A trava da porta libera alguns minutos após o término do programa, quando a temperatura interna baixa. Se ficar travada por horas, o problema pode estar no sensor de temperatura — aí vale chamar a assistência técnica.
+Sim, completamente normal. A trava da porta libera alguns minutos após o término do programa, quando a temperatura interna baixa. Se ficar travada por horas, o problema pode estar no sensor de temperatura, aí vale chamar a assistência técnica.
 
 ### Posso usar água sanitária para limpar o dispenser?
 
@@ -121,7 +121,7 @@ Evite. A água sanitária corrói a borracha e os canais de plástico do dispens
 
 ### Por que a máquina fica com cheiro de queimado na primeira secagem?
 
-É o cheiro de poeira acumulada no resistor de aquecimento. Rode um ciclo de secagem vazio, com a máquina sem roupas, para eliminar o resíduo. Se o cheiro persistir no segundo uso, desligue e chame um técnico — pode ser algo preso no duto de ar.
+É o cheiro de poeira acumulada no resistor de aquecimento. Rode um ciclo de secagem vazio, com a máquina sem roupas, para eliminar o resíduo. Se o cheiro persistir no segundo uso, desligue e chame um técnico, pode ser algo preso no duto de ar.
 
 ### O ciclo de limpeza substitui a limpeza manual?
 

@@ -7,10 +7,10 @@ tags: ["lava e seca altura e dimensões", "largura", "profundidade", "altura"]
 author: "Marcelo França"
 keywords: ["lava e seca altura e dimensões", "largura", "profundidade", "altura", "espaço para instalação", "medidas da lava e seca"]
 image: "/images/blog/lava-e-seca-altura-e-dimensoes.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
-Muita gente acha que qualquer lava e seca serve em qualquer cantinho da casa. Basta medir a largura e a profundidade, empurrar pro lugar e pronto — mas não é bem assim que funciona.
+Muita gente acha que qualquer lava e seca serve em qualquer cantinho da casa. Basta medir a largura e a profundidade, empurrar pro lugar e pronto, mas não é bem assim que funciona.
 
 A questão de lava e seca altura e dimensões vai muito além de “cabe ou não cabe”. A altura, por exemplo, é a medida que mais surpreende: ela muda conforme o ciclo de secagem, e alguns gabinetes ou nichos planejados ficam inutilizáveis por causa disso.
 
@@ -26,7 +26,7 @@ O que muda de verdade é a profundidade. É ela que define se a máquina vai sob
 
 ### O peso e a abertura da porta contam na hora de medir
 
-Outro ponto que o pessoal esquece: o peso da máquina. Uma lava e seca cheia, com roupa e água, passa fácil dos 70 kg. Então o piso precisa ser firme, e o acesso ao local de instalação tem que permitir a passagem do aparelho — meça portas e corredores antes de comprar.
+Outro ponto que o pessoal esquece: o peso da máquina. Uma lava e seca cheia, com roupa e água, passa fácil dos 70 kg. Então o piso precisa ser firme, e o acesso ao local de instalação tem que permitir a passagem do aparelho, meça portas e corredores antes de comprar.
 
 A abertura da porta também influencia. A maioria abre para frente, então você precisa de uns 10 cm extras na frente da máquina pra abrir o tambor com folga. Na prática, some isso à profundidade total e veja se o espaço ainda te atende.
 
@@ -54,16 +54,16 @@ Somando tudo, o que parece uma simples questão de centímetros na verdade defin
 
 Antes de sair medindo a máquina, meça o vão onde ela vai morar. O erro mais comum é comprar no olho e descobrir na entrega que o armário ou o nicho não fecha.
 
-1. **Meça o vão com a trena em três pontos.** Largura, altura e profundidade do local onde a máquina vai ficar — e meça sempre de cima pra baixo e de baixo pra cima, porque parede torta é mais comum do que parece. Anote o menor valor de cada medida: é ele que vale.
+1. **Meça o vão com a trena em três pontos.** Largura, altura e profundidade do local onde a máquina vai ficar, e meça sempre de cima pra baixo e de baixo pra cima, porque parede torta é mais comum do que parece. Anote o menor valor de cada medida: é ele que vale.
 2. **Conferir o acesso até o local.** Parece bobagem, mas porta de quarto com 60 cm de largura e corredor apertado são os vilões da instalação. Se a lava e seca tiver 60 cm de largura, ela entra de lado, mas o entregador precisa de espaço pra manobrar sem arranhar a parede.
-3. **Considere a abertura da porta antes de fechar o negócio.** Alguns modelos têm a porta que abre pra baixo, outros pro lado, e isso muda completamente a logística. Com o aparelho no lugar, abra a porta e veja se ela encosta no armário do lado — se encostar, você não vai conseguir tirar a roupa com conforto.
+3. **Considere a abertura da porta antes de fechar o negócio.** Alguns modelos têm a porta que abre pra baixo, outros pro lado, e isso muda completamente a logística. Com o aparelho no lugar, abra a porta e veja se ela encosta no armário do lado, se encostar, você não vai conseguir tirar a roupa com conforto.
 4. **Deixe uma folga mínima de 2 cm em cada lateral.** A máquina precisa respirar e o instalador precisa enfiar a mão pra conectar a mangueira. Na profundidade, some a mangueira de saída de água: se ela vem reta, você perde uns 5 cm atrás do aparelho.
 5. **Confira o nível do piso antes de ligar.** Um piso desnivelado faz a lava e seca vibrar e andar sozinha no ciclo de centrifugação. Use um nível de bolha sobre a máquina e ajuste os pés rosqueáveis até a bolha ficar no centro.
 6. **Calcule o contra-peso na hora de subir escada.** Uma máquina com tambor grande pode passar dos 90 kg, e o transporte em andar sem elevador exige planejamento. Combine com a loja se a entrega inclui subida de escada e a instalação completa, porque isso muda o valor final.
 
 ### A exceção dos edredons e cobertores
 
-Lá pelas tantas, todo mundo descobre que a medida da máquina não é o único número que importa. Um edredom de casal, por exemplo, raramente seca numa leva só — mesmo que a profundidade da lavadora seja generosa. É o tipo de coisa que você só percebe na prática, quando o alarme de fim de ciclo toca e o edredom ainda está úmido nas pontas.
+Lá pelas tantas, todo mundo descobre que a medida da máquina não é o único número que importa. Um edredom de casal, por exemplo, raramente seca numa leva só, mesmo que a profundidade da lavadora seja generosa. É o tipo de coisa que você só percebe na prática, quando o alarme de fim de ciclo toca e o edredom ainda está úmido nas pontas.
 
 Nesse caso, a solução é dividir em duas secagens ou escolher um modelo com tambor maior que o da lava e seca tradicional. Vale ler a etiqueta do tecido antes de qualquer coisa: materiais sintéticos e plumas comportam calor diferente, e isso muda completamente o tempo de secagem.
 
@@ -77,7 +77,7 @@ Se a sua lavanderia é minúscula, meça também a folga da porta aberta. Uma m�
 
 A medida que o site anuncia quase nunca é a real. Os fabricantes informam a profundidade sem contar a tampa traseira, a válvula de água e o puxador. Quando você monta o registro e o esgoto, some fácil uns 5 ou 6 centímetros.
 
-Comprei um dia uma lava e seca que cabia "perfeitamente" no nicho — no papel. Na hora de encaixar, tive que devolver e pagar frete de retorno.
+Comprei um dia uma lava e seca que cabia "perfeitamente" no nicho, no papel. Na hora de encaixar, tive que devolver e pagar frete de retorno.
 
 Então meça o vão e some a folga de mangueiras. Elas precisam de um raio de curvatura que muita gente ignora. Dobrar mangueira em ângulo reto trava o fluxo e a máquina acusa erro de drenagem.
 
@@ -85,7 +85,7 @@ Então meça o vão e some a folga de mangueiras. Elas precisam de um raio de cu
 
 Parece besteira, mas é onde mais vejo gente errando. Você instala a máquina num corredor de 70 cm e descobre que a porta de vidro precisa de quase um metro pra abrir totalmente. Aí fica impossível tirar o edredom sem bater o cotovelo na parede.
 
-Outro detalhe: deixar a máquina colada na parede de trás. Ela vibra, encosta, e o barulho vira um tambor. Respeite o espaço mínimo que o manual pede — normalmente o próprio puxador já garante a distância certa.
+Outro detalhe: deixar a máquina colada na parede de trás. Ela vibra, encosta, e o barulho vira um tambor. Respeite o espaço mínimo que o manual pede, normalmente o próprio puxador já garante a distância certa.
 
 ### Nível de bolha é item obrigatório, não opcional
 
@@ -97,7 +97,7 @@ Dá, sim. O que salva o projeto é medir o vão com precisão e conferir se a po
 
 ### Precisa de saída de água especial?
 
-Não, ela usa a mesma conexão de uma máquina comum. Só garanta que a mangueira de dreno alcance o ponto de escoamento sem dobras forçadas. Se o local for longe, compre uma extensão própria — isso evita vazamento.
+Não, ela usa a mesma conexão de uma máquina comum. Só garanta que a mangueira de dreno alcance o ponto de escoamento sem dobras forçadas. Se o local for longe, compre uma extensão própria, isso evita vazamento.
 
 ### As dimensões mudam se eu colocar num armário?
 

@@ -5,11 +5,11 @@ date: "2026-07-23T14:31:27-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-lava-e-seca-inverter.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
-Inverter descreve o controle de um motor; não informa sozinho quanto uma lava e seca consumirá ou quanto barulho fará. Para escolher, compare o aparelho completo e os ciclos que realmente usará.
+Inverter descreve o controle de um motor; não informa sozinho quanto uma lava e seca consumirá ou quanto barulho fará. Para escolher, compare o aparelho completo e os ciclos que usará.
 
 ## Consumo de lavagem e de secagem
 

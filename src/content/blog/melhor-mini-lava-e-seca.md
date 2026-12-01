@@ -5,11 +5,11 @@ date: "2026-07-23T23:36:02-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-mini-lava-e-seca.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
-“Mini lava e seca” não é uma especificação técnica. O nome pode aparecer em anúncios de lavadoras portáteis, pequenos aparelhos com centrifugação ou equipamentos com outras funções. Antes de comparar preços, identifique o que o produto realmente faz.
+“Mini lava e seca” não é uma especificação técnica. O nome pode aparecer em anúncios de lavadoras portáteis, pequenos aparelhos com centrifugação ou equipamentos com outras funções. Antes de comparar preços, identifique o que o produto faz.
 
 Não apresentamos máquinas convencionais de 11 a 14 kg como se fossem minilavadoras. A decisão por um aparelho compacto começa pelas dimensões e pela carga declarada no manual.
 

@@ -7,12 +7,12 @@ tags: ["erro ue lg lava e seca", "código UE LG", "carga desbalanceada", "redist
 author: "Marcelo França"
 keywords: ["erro ue lg lava e seca", "código UE LG", "carga desbalanceada", "redistribuir roupas", "centrifugação", "excesso de roupas"]
 image: "/images/blog/erro-ue-lg-lava-e-seca.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 ---
 
 Parece um problema raro, mas na prática é uma das buscas mais comuns entre donos de lava e seca da LG. O temido “erro ue” surge do nada, a máquina para no meio do ciclo e você fica sem saber se é algo simples ou se precisa chamar um técnico.
 
-A boa notícia (e isso eu posso afirmar com tranquilidade): na maioria dos casos, o erro ue lg lava e seca está ligado à drenagem ou ao excesso de espuma — coisas que dá pra resolver em casa, sem desembolsar nada.
+A boa notícia (e isso eu posso afirmar com tranquilidade): na maioria dos casos, o erro ue lg lava e seca está ligado à drenagem ou ao excesso de espuma, coisas que dá pra resolver em casa, sem desembolsar nada.
 
 Aqui você vai ver as causas mais prováveis, o passo a passo para diagnosticar e as soluções práticas para cada cenário.
 
@@ -66,7 +66,7 @@ Antes de sair desmontando qualquer coisa, vale uma verdade: a maioria dos casos 
 
 6. **Verifique os pés e os parafusos de transporte.** Se a máquina foi mudada de lugar recentemente, confira se os parafusos que estabilizam o tambor foram removidos. Eles ficam na parte traseira e, esquecidos, causam vibração extrema e confundem o sensor.
 
-7. **Limpe o filtro da bomba.** Ele fica num compartimento na parte da frente, atrás de uma tampinha. Retire fiapos, moedas e resto de papel que ficam presos — isso alivia o esforço do motor durante a centrifugação.
+7. **Limpe o filtro da bomba.** Ele fica num compartimento na parte da frente, atrás de uma tampinha. Retire fiapos, moedas e resto de papel que ficam presos, isso alivia o esforço do motor durante a centrifugação.
 
 ### Quando o "faça você mesmo" vira risco
 
@@ -76,7 +76,7 @@ Sinais claros de que a hora é de ligar pra assistência: o erro aparece com pou
 
 ### O que o técnico vai fazer
 
-Ele dispõe de multímetro e conhecimento de placa pra testar o sensor de forma isolada. Às vezes a solução é uma calibragem simples, outras vezes a troca da peça. Deixa com quem entende — o custo de um conserto é bem menor que o de uma lavadora nova.
+Ele dispõe de multímetro e conhecimento de placa pra testar o sensor de forma isolada. Às vezes a solução é uma calibragem simples, outras vezes a troca da peça. Deixa com quem entende, o custo de um conserto é bem menor que o de uma lavadora nova.
 
 ### Uma rotina simples de prevenção
 
@@ -88,11 +88,11 @@ Respeite o limite de peso da sua máquina. Encher até o talo é o caminho mais 
 
 ### Manutenção que evita dor de cabeça
 
-A cada três meses, vale revisar os pés niveladores com uma chave. Máquina que vibra demais desalinha sozinha com o tempo. Aproveite e limpe o filtro da bomba — resíduo acumulado também mexe com o balanceamento. Com esse cuidado básico, a lavadora trabalha tranquila por anos.
+A cada três meses, vale revisar os pés niveladores com uma chave. Máquina que vibra demais desalinha sozinha com o tempo. Aproveite e limpe o filtro da bomba, resíduo acumulado também mexe com o balanceamento. Com esse cuidado básico, a lavadora trabalha tranquila por anos.
 
 ### O código apaga sozinho e a máquina volta a funcionar?
 
-Pode acontecer. Se o erro some quando você redistribui a roupa e reabre a porta, o sensor só deu um alerta pontual de desbalanceamento. Fique de olho se ele reaparece com frequência — aí o problema deixa de ser pontual.
+Pode acontecer. Se o erro some quando você redistribui a roupa e reabre a porta, o sensor só deu um alerta pontual de desbalanceamento. Fique de olho se ele reaparece com frequência, aí o problema deixa de ser pontual.
 
 ### Lavar edredom ou tapete sempre vai dar esse erro?
 

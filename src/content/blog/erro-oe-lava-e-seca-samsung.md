@@ -5,7 +5,7 @@ date: "2026-08-18T13:06:33-03:00"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/erro-oe-lava-e-seca-samsung.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:27:15Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/"]
 ---
@@ -30,4 +30,4 @@ A falha não é uma recomendação automática para limpar a bomba nem trocar o 
 
 ## Referências consultadas
 
-- [Samsung — tabela de códigos e orientações](https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/)
+- [Samsung, tabela de códigos e orientações](https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/)
