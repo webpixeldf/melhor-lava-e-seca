@@ -1,4 +1,4 @@
-export const editorialUpdated = '2026-09-07T23:43:17Z';
+export const editorialUpdated = '2026-11-19T12:00:00Z';
 export const authorPath = '/autores/marcelo-franca/';
 export const authorUrl = 'https://melhorlavaeseca.com' + authorPath;
 export function displayDate(value) {

@@ -5,7 +5,7 @@ date: "2026-07-23T00:00:58-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-lava-e-seca-samsung-11kg-e-13kg.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:08:41Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
@@ -32,3 +32,5 @@ A tabela usa o catálogo documental do site. Confira a fonte da versão e a data
 {% catalog samsung %}
 
 Para avaliar preço, compare vendedor, frete, tensão e estado do produto. Consulte também os [critérios editoriais](/sobre/).
+
+Se você ainda compara marcas, o [artigo sobre marcas de lava e seca](/blog/melhores-marca-de-lava-e-seca/) explica como fazer essa comparação sem generalizar.

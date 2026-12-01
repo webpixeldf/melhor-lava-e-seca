@@ -5,7 +5,7 @@ date: "2026-08-04T14:36:55-03:00"
 category: "Review"
 author: "Marcelo França"
 image: "/images/blog/lava-e-seca-samsung-e-boa.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:08:41Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
@@ -30,3 +30,5 @@ A tabela usa o catálogo documental do site. Confira a fonte da versão e a data
 {% catalog samsung %}
 
 Para avaliar preço, compare vendedor, frete, tensão e estado do produto. Consulte também os [critérios editoriais](/sobre/).
+
+Antes de decidir entre marcas, vale ler [marcas de lava e seca: como comparar sem generalizar](/blog/melhores-marca-de-lava-e-seca/).
