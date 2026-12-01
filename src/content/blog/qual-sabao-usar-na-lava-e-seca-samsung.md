@@ -5,7 +5,7 @@ date: "2026-09-03T16:22:16-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/qual-sabao-usar-na-lava-e-seca-samsung.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/", "https://www.samsung.com/br/support/"]
 ---
@@ -38,3 +38,8 @@ Uma dúvida sobre detergente não exige um ranking de lava e seca. Para caracter
 
 - [Samsung, avisos, incluindo espuma em excesso](https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/)
 - [Samsung, suporte e manuais](https://www.samsung.com/br/support/)
+
+## Leia também
+
+- [Como calibrar a lava e seca Samsung: Guia Completo 2026](/blog/como-calibrar-a-lava-e-seca-samsung/)
+- [Como deixar a roupa cheirosa na lava e seca: Guia 2026](/blog/como-deixar-a-roupa-cheirosa-na-lava-e-seca/)

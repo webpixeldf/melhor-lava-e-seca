@@ -5,7 +5,7 @@ date: "2026-08-10T13:39:04-03:00"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-instalar-lava-e-seca.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.samsung.com/br/support/category/home-appliances/laundry/"]
 ---
@@ -35,3 +35,8 @@ Veja os guias de instalação em apartamento e [planejamento de nicho](/blog/mel
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.samsung.com/br/support/category/home-appliances/laundry/)
+
+## Leia também
+
+- [Como instalar lava e seca Midea: Guia Completo e Soluções](/blog/como-instalar-lava-e-seca-midea/)
+- [Lava e seca frontal: como escolher e instalar](/blog/melhor-lava-e-seca-frontal/)

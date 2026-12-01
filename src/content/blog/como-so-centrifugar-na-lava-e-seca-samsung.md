@@ -5,7 +5,7 @@ date: "2026-09-07T00:19:30Z"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-so-centrifugar-na-lava-e-seca-samsung.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.samsung.com/br/support/category/home-appliances/laundry/"]
 ---
@@ -35,3 +35,8 @@ Para a etapa térmica, leia [como secar na Samsung](/blog/como-secar-na-lava-e-s
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.samsung.com/br/support/category/home-appliances/laundry/)
+
+## Leia também
+
+- [Como centrifugar na lava e seca LG](/blog/como-centrifugar-na-lava-e-seca-lg/)
+- [Como calibrar a lava e seca Samsung: Guia Completo 2026](/blog/como-calibrar-a-lava-e-seca-samsung/)

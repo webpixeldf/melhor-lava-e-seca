@@ -5,7 +5,7 @@ date: "2026-08-07T18:02:02-03:00"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-calibrar-lava-e-seca-lg.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.lg.com/br/suporte/ajuda-artigos/"]
 ---
@@ -35,3 +35,8 @@ Veja a [orientação oficial de nivelamento](https://www.lg.com/br/suporte/supor
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.lg.com/br/suporte/ajuda-artigos/)
+
+## Leia também
+
+- [Erro ue LG lava e seca: Causas, Soluções e Guia Completo](/blog/erro-ue-lg-lava-e-seca/)
+- [Como secar na lava e seca Samsung: carga e programa](/blog/como-secar-na-lava-e-seca-samsung/)

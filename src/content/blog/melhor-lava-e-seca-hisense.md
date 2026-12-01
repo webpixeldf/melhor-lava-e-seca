@@ -5,7 +5,7 @@ date: "2026-07-22T18:22:14-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-lava-e-seca-hisense.webp"
-updated: "2026-12-01T14:08:41Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
@@ -36,3 +36,8 @@ A tabela usa o catálogo documental do site. Confira a fonte da versão e a data
 Para avaliar preço, compare vendedor, frete, tensão e estado do produto. Consulte também os [critérios editoriais](/sobre/).
 
 Se você ainda compara marcas, o [artigo sobre marcas de lava e seca](/blog/melhores-marca-de-lava-e-seca/) explica como fazer essa comparação sem generalizar.
+
+## Leia também
+
+- [Hisense 13kg lava e seca: Guia Completo e Dicas Práticas](/blog/hisense-13kg-lava-e-seca/)
+- [Hisense lava e seca 11kg: Guia Completo e Dicas Práticas](/blog/hisense-lava-e-seca-11kg/)

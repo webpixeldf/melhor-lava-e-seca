@@ -5,7 +5,7 @@ date: "2026-08-31T19:08:52-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-lava-seca-e-dobra.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
@@ -30,3 +30,8 @@ O resultado depende da roupa, da carga e do programa. Não há base para promete
 A expressão também pode descrever um serviço que recebe, lava, seca e devolve roupas dobradas. Nesse caso, compare as condições do serviço, e não as especificações de um eletrodoméstico.
 
 Para uma máquina doméstica, use o [comparativo de lavagem e secagem](/#comparativo) e o [guia sobre cuidados com as roupas](/blog/lava-e-seca-estraga-roupa/). Pergunte ao vendedor exatamente qual etapa é automática antes de fechar a compra.
+
+## Leia também
+
+- [Porta da lava e seca LG travada: o que conferir](/blog/como-destravar-a-porta-da-lava-e-seca-lg/)
+- [Lava e seca seminova: o que conferir antes de comprar](/blog/lava-e-seca-semi-nova-como-comprar/)

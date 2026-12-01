@@ -5,7 +5,7 @@ date: "2026-09-06T19:09:04Z"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-secar-na-lava-e-seca-samsung.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.samsung.com/br/support/home-appliances/lava-e-seca-minha-maquina-nao-esta-secando-as-roupas/"]
 ---
@@ -35,3 +35,8 @@ Diante de HC2, consulte o [guia do código de temperatura](/blog/erro-hc2-lava-e
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.samsung.com/br/support/home-appliances/lava-e-seca-minha-maquina-nao-esta-secando-as-roupas/)
+
+## Leia também
+
+- [Como calibrar a lava e seca Samsung: Guia Completo 2026](/blog/como-calibrar-a-lava-e-seca-samsung/)
+- [Como deixar roupa de molho na lava e seca Samsung: Guia 2026](/blog/como-deixar-roupa-de-molho-na-lava-e-seca-samsung/)

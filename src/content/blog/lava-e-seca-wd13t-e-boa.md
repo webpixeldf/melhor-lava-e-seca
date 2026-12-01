@@ -5,7 +5,7 @@ date: "2026-07-23T18:23:45-03:00"
 category: "Review"
 author: "Marcelo França"
 image: "/images/blog/lava-e-seca-wd13t-e-boa.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd5300t-13kg-gray-wd13t504dbnfaz/"]
 ---
@@ -35,3 +35,9 @@ A [seleção principal](/#comparativo) inclui a WD13FG identificada separadament
 ## Referências consultadas
 
 - [Samsung, ficha WD13T504DBNFAZ](https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd5300t-13kg-gray-wd13t504dbnfaz/)
+
+## Leia também
+
+- [Funções do painel da lava e seca Samsung: Guia Completo e Dicas](/blog/funcoes-painel-lava-e-seca-samsung/)
+- [Lava e seca Samsung preço: Tudo o Que Você Precisa Saber](/blog/lava-e-seca-samsung-preco/)
+- [Electrolux LSP11 Perfect Care: ficha e pontos de atenção](/blog/lava-e-seca-electrolux-perfect-care-e-boa/)

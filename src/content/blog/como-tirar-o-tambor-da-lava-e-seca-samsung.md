@@ -5,7 +5,7 @@ date: "2026-09-07T17:44:13Z"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-tirar-o-tambor-da-lava-e-seca-samsung.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.samsung.com/br/support/category/home-appliances/laundry/"]
 ---
@@ -35,3 +35,8 @@ Consulte a assistência para o modelo. Para manutenção de rotina, veja [limpez
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.samsung.com/br/support/category/home-appliances/laundry/)
+
+## Leia também
+
+- [Como lavar o tambor da lava e seca Samsung: Guia 2026](/blog/como-lavar-o-tambor-da-lava-e-seca-samsung/)
+- [Como calibrar a lava e seca Samsung: Guia Completo 2026](/blog/como-calibrar-a-lava-e-seca-samsung/)

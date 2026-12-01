@@ -5,7 +5,7 @@ date: "2026-08-05T14:30:07-03:00"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/erro-hc2-lava-e-seca-samsung.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.samsung.com/de/support/home-appliances/waschmaschinen-fehlermeldungen/"]
 ---
@@ -33,3 +33,9 @@ A assistência deve relacionar código, sintomas e modelo antes de indicar repar
 ## Referências consultadas
 
 - [Samsung, códigos, incluindo HC2 e HOT](https://www.samsung.com/de/support/home-appliances/waschmaschinen-fehlermeldungen/)
+
+## Leia também
+
+- [Erro 5ud lava e seca Samsung: Causas e Como Resolver 2026](/blog/erro-5ud-lava-e-seca-samsung/)
+- [Erro ddc lava e seca Samsung: Causas e Como Resolver 2026](/blog/erro-ddc-lava-e-seca-samsung/)
+- [Erro oc lava e seca Samsung: Causas e Como Resolver 2026](/blog/erro-oc-lava-e-seca-samsung/)

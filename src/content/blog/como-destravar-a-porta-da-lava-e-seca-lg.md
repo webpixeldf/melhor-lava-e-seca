@@ -5,7 +5,7 @@ date: "2026-08-09T13:13:36-03:00"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-destravar-a-porta-da-lava-e-seca-lg.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.lg.com/br/suporte/ajuda-artigos/"]
 ---
@@ -35,3 +35,8 @@ Para conferir programas e centrifugação, veja o [guia de uso da centrifugaçã
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.lg.com/br/suporte/ajuda-artigos/)
+
+## Leia também
+
+- [Como destravar a lava e seca Samsung: Guia Completo 2026](/blog/como-destravar-a-lava-e-seca-samsung/)
+- [Erro DE1 lava e seca LG: Causas, Soluções e Guia Completo](/blog/erro-de1-lava-e-seca-lg/)

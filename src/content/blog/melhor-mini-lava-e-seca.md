@@ -5,7 +5,7 @@ date: "2026-07-23T23:36:02-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-mini-lava-e-seca.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
@@ -30,3 +30,8 @@ Uma carga pequena pode servir a poucas peças, mas exigir várias etapas para ro
 Não conte com alegações genéricas de esterilização, secagem instantânea ou substituição de uma máquina convencional sem documentação compatível. Se faltar manual ou identificação do fabricante, não há informação suficiente para uma comparação responsável.
 
 Para aparelhos de porte convencional, consulte [dimensões e instalação](/blog/lava-e-seca-altura-e-dimensoes/) e o [comparativo geral](/#comparativo).
+
+## Leia também
+
+- [Funções lava e seca Samsung: Guia Completo com Dicas 2026](/blog/funcoes-lava-e-seca-samsung/)
+- [Funções do painel da lava e seca Samsung: Guia Completo e Dicas](/blog/funcoes-painel-lava-e-seca-samsung/)

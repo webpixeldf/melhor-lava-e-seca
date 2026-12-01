@@ -5,7 +5,7 @@ date: "2026-09-01T01:24:13-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-lava-e-seca-de-embutir.webp"
-updated: "2026-09-07T23:43:17Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
@@ -36,3 +36,8 @@ A tabela usa o catálogo documental do site. Confira a fonte da versão e a data
 {% catalog all %}
 
 Para avaliar preço, compare vendedor, frete, tensão e estado do produto. Consulte também os [critérios editoriais](/sobre/).
+
+## Leia também
+
+- [Armário para embutir lava e seca: Guia Completo e Dicas](/blog/armario-para-embutir-lava-e-seca/)
+- [Lava e seca frontal: como escolher e instalar](/blog/melhor-lava-e-seca-frontal/)

@@ -5,7 +5,7 @@ date: "2026-08-08T17:45:34-03:00"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-centrifugar-na-lava-e-seca-lg.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.lg.com/br/suporte/ajuda-artigos/"]
 ---
@@ -35,3 +35,8 @@ Se houver vibração, consulte [nivelamento e carga na LG](/blog/como-calibrar-l
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.lg.com/br/suporte/ajuda-artigos/)
+
+## Leia também
+
+- [Como só centrifugar na lava e seca Samsung](/blog/como-so-centrifugar-na-lava-e-seca-samsung/)
+- [Lava e seca LG: nivelamento, carga e calibração](/blog/como-calibrar-lava-e-seca-lg/)

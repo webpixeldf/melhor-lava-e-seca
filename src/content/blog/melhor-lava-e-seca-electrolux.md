@@ -5,7 +5,7 @@ date: "2026-07-21T14:19:13-03:00"
 category: "Comparativo"
 author: "Marcelo França"
 image: "/images/blog/melhor-lava-e-seca-electrolux.webp"
-updated: "2026-12-01T14:08:41Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 ---
 
@@ -36,3 +36,8 @@ A tabela usa o catálogo documental do site. Confira a fonte da versão e a data
 Para avaliar preço, compare vendedor, frete, tensão e estado do produto. Consulte também os [critérios editoriais](/sobre/).
 
 Antes de decidir entre marcas, vale ler [marcas de lava e seca: como comparar sem generalizar](/blog/melhores-marca-de-lava-e-seca/).
+
+## Leia também
+
+- [Comparar lava e seca: Guia Completo e Dicas Práticas 2026](/blog/comparar-lava-e-seca/)
+- [Electrolux LSP11 Perfect Care: ficha e pontos de atenção](/blog/lava-e-seca-electrolux-perfect-care-e-boa/)

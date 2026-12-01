@@ -5,7 +5,7 @@ date: "2026-08-04T23:40:17-03:00"
 category: "Review"
 author: "Marcelo França"
 image: "/images/blog/lava-e-seca-samsung-bespoke-e-boa.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-07T23:43:17Z"
 sources: ["https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd9400b-washer-dryer-combo-ai-ecobubble-ai-wash-quickdrive-14kg-black-wd14bb944dgbaz/", "https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd8000dk-combo-all-in-one-combo-super-speed-20kg-gray-wd20db8995bzaz/"]
 ---
@@ -36,3 +36,9 @@ Consulte as fichas oficiais abaixo e o [guia de escolha](/#guia) antes de decidi
 
 - [Samsung. Bespoke WD14B](https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd9400b-washer-dryer-combo-ai-ecobubble-ai-wash-quickdrive-14kg-black-wd14bb944dgbaz/)
 - [Samsung. Bespoke WD20D](https://www.samsung.com/br/washers-and-dryers/washer-dryer-combo/wd8000dk-combo-all-in-one-combo-super-speed-20kg-gray-wd20db8995bzaz/)
+
+## Leia também
+
+- [Lava e seca Samsung é boa? Como avaliar a compra](/blog/lava-e-seca-samsung-e-boa/)
+- [Samsung WD13T é boa? Capacidade e pontos de atenção](/blog/lava-e-seca-wd13t-e-boa/)
+- [Lava e seca Samsung: compare capacidades e recursos](/blog/melhor-lava-e-seca-samsung/)

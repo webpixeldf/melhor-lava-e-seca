@@ -5,7 +5,7 @@ date: "2026-09-06T15:24:30Z"
 category: "Manutenção"
 author: "Marcelo França"
 image: "/images/blog/como-lavar-roupa-na-lava-e-seca.webp"
-updated: "2026-09-08T00:21:43Z"
+updated: "2026-12-01T14:55:37Z"
 reviewed: "2026-09-08T00:21:43Z"
 sources: ["https://www.samsung.com/br/support/category/home-appliances/laundry/"]
 ---
@@ -37,3 +37,8 @@ Para escolher detergente, consulte [sabão líquido para lava e seca](/blog/melh
 ## Referências consultadas
 
 - [Documentação e orientações oficiais](https://www.samsung.com/br/support/category/home-appliances/laundry/)
+
+## Leia também
+
+- [Como deixar a roupa cheirosa na lava e seca: Guia 2026](/blog/como-deixar-a-roupa-cheirosa-na-lava-e-seca/)
+- [Como deixar roupa de molho na lava e seca LG: Guia 2026](/blog/como-deixar-roupa-de-molho-na-lava-e-seca-lg/)
