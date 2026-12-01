@@ -7,7 +7,7 @@ tags: ["erro e3 lava e seca electrolux", "código E3", "sensor de nível", "exce
 author: "Marcelo França"
 keywords: ["erro e3 lava e seca electrolux", "código E3", "sensor de nível", "excesso de água", "placa eletrônica", "manutenção Electrolux"]
 image: "/images/blog/erro-e3-lava-e-seca-electrolux.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Muita gente acredita que o erro E3 na lava e seca é sentença de morte para o aparelho, ou que só um técnico caro resolve. Mas a verdade é bem diferente: na maioria das vezes, o problema está em algo simples, como um filtro entupido ou uma mangueira torcida.
@@ -124,3 +124,4 @@ Quer encurtar a pesquisa? A [lista com as melhores lava e seca testadas](/) resu
 - [Electrolux LST12: é lavadora ou lava e seca?](/blog/lava-e-seca-12kg-electrolux-abertura-superior-lst12/)
 - [Lava e seca 12 kg Electrolux: Guia Completo e Dicas 2026](/blog/lava-e-seca-12-kg-electrolux/)
 - [As lava e seca mais bem avaliadas, lado a lado](/)
+- [Erro F5 E3 lava e seca Brastemp: Guia Completo e Soluções](/blog/erro-f5-e3-lava-e-seca-brastemp/)

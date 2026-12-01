@@ -7,7 +7,7 @@ tags: ["erro ie lava e seca electrolux", "código IE", "entrada de água", "mang
 author: "Marcelo França"
 keywords: ["erro ie lava e seca electrolux", "código IE", "entrada de água", "mangueira", "válvula de entrada", "pressão da água"]
 image: "/images/blog/erro-ie-lava-e-seca-electrolux.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Lá pelas nove da noite, com a cesta de roupa na mão, apertei o botão da lava e seca e a máquina travou no painel, piscando as letras "IE". Aquele código pequeno no display foi suficiente pra transformar a rotina num quebra-cabeça.
@@ -125,3 +125,6 @@ Na dúvida sobre qual modelo compensa, o [ranking de lava e seca atualizado](/) 
 - [Electrolux LST12: é lavadora ou lava e seca?](/blog/lava-e-seca-12kg-electrolux-abertura-superior-lst12/)
 - [Lava e seca 12 kg Electrolux: Guia Completo e Dicas 2026](/blog/lava-e-seca-12-kg-electrolux/)
 - [Ranking das melhores lava e seca do mercado](/)
+- [Erro 1e lava e seca LG: Causas, Soluções e Guia Completo](/blog/erro-1e-lava-e-seca-lg/)
+- [Lava e seca agua quente e fria: Guia Prático e Dicas 2026](/blog/lava-e-seca-agua-quente-e-fria/)
+- [Lava e seca vazando água por baixo: Guia Completo e Dicas](/blog/lava-e-seca-vazando-agua-por-baixo/)

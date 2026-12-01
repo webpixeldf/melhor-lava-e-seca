@@ -7,7 +7,7 @@ tags: ["como resetar lava e seca samsung wd11", "resetar lava e seca samsung wd1
 author: "Marcelo França"
 keywords: ["como resetar lava e seca samsung wd11", "resetar lava e seca samsung wd11", "painel da lava e seca", "programas de lavagem", "ciclo de secagem", "lavagem delicada"]
 image: "/images/blog/como-resetar-lava-e-seca-samsung-wd11.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Sua lava e seca Samsung WD11 travou no meio do ciclo, a luz de erro pisca sem parar, e a máquina ignora o que você pede? Esse é um dos problemas mais comuns que vejo por aí, e a boa notícia é que, na maioria dos casos, a solução está a um passo de distância.

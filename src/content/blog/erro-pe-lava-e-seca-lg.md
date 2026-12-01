@@ -7,7 +7,7 @@ tags: ["erro pe lava e seca lg", "código PE", "sensor de nível de água", "pre
 author: "Marcelo França"
 keywords: ["erro pe lava e seca lg", "código PE", "sensor de nível de água", "pressostato", "placa eletrônica", "manutenção LG"]
 image: "/images/blog/erro-pe-lava-e-seca-lg.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Tem coisa mais frustrante do que colocar a roupa pra lavar, esperar a máquina terminar o ciclo e, na hora de tirar a peça, encontrar ela ensopada e cheirando mal? Esse é o custo real de ignorar o erro pe lava e seca lg: o tempo perdido, o dinheiro gasto com novo sabão e amaciante para refazer a lavagem, e a peça querida que pode até mofar se ficar esquecida no cesto.
@@ -113,3 +113,5 @@ Se a ideia é comparar antes de comprar, dá uma olhada na [seleção das melhor
 - [Erro OE na lava e seca Samsung: o que significa](/blog/erro-oe-lava-e-seca-samsung/)
 - [Erro ie lava e seca Electrolux: Guia Completo e Soluções](/blog/erro-ie-lava-e-seca-electrolux/)
 - [Nossa seleção de lava e seca por faixa de uso](/)
+- [Erro 1e lava e seca LG: Causas, Soluções e Guia Completo](/blog/erro-1e-lava-e-seca-lg/)
+- [Erro DE1 lava e seca LG: Causas, Soluções e Guia Completo](/blog/erro-de1-lava-e-seca-lg/)

@@ -7,7 +7,7 @@ tags: ["lava e seca mais barata do mercado", "lava e seca barata", "promoção",
 author: "Marcelo França"
 keywords: ["lava e seca mais barata do mercado", "lava e seca barata", "promoção", "ofertas", "custo-benefício", "Magazine Luiza"]
 image: "/images/blog/lava-e-seca-mais-barata-do-mercado.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Será que dá pra encontrar uma lava e seca mais barata do mercado sem abrir mão do básico? Essa é a dúvida que martela quando a gente vê os preços das máquinas completas e pensa: "será que vou precisar vender um rim?

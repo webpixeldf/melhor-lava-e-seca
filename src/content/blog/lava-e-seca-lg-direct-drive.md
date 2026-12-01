@@ -7,7 +7,7 @@ tags: ["lava e seca lg direct drive", "motor Direct Drive", "AI DD", "inverter L
 author: "Marcelo França"
 keywords: ["lava e seca lg direct drive", "motor Direct Drive", "AI DD", "inverter LG", "menor ruído", "menor vibração"]
 image: "/images/blog/lava-e-seca-lg-direct-drive.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 A lava e seca LG direct drive é uma das compras mais inteligentes que você pode fazer para a sua casa. Ela junta duas funções em um só eletrodoméstico, economizando espaço e tempo no dia a dia, e o motor de acionamento direto é o grande diferencial: menos barulho, menos vibração e mais durabilidade.
@@ -121,3 +121,7 @@ Se ainda restou dúvida, o [guia com os modelos de lava e seca que recomendamos]
 - [Lava e seca de abertura superior: o que verificar](/blog/melhor-maquina-lava-e-seca-abertura-superior/)
 - [Lava e seca com IA: quais recursos comparar?](/blog/melhor-lava-e-seca-com-inteligencia-artificial/)
 - [Nossa seleção de lava e seca por faixa de uso](/)
+
+## Leia também
+
+- [Lava e seca LG 11 kg é boa: Vale a Pena? Review Completo](/blog/lava-e-seca-lg-11-kg-e-boa/)

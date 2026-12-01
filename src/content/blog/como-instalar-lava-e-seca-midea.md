@@ -7,7 +7,7 @@ tags: ["como instalar lava e seca midea", "instalar lava e seca midea", "painel 
 author: "Marcelo França"
 keywords: ["como instalar lava e seca midea", "instalar lava e seca midea", "painel da lava e seca", "programas de lavagem", "ciclo de secagem", "lavagem delicada"]
 image: "/images/blog/como-instalar-lava-e-seca-midea.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 “Comprei uma lava e seca Midea e agora? Instalo eu mesmo ou chamo um técnico?”, essa é a pergunta que passa na cabeça de todo mundo quando o caminhão da entrega some na esquina. Se você está lendo isso, provavelmente está encarando a caixa no chão da sala, com o manual na mão e um pouco de receio de fazer besteira.
@@ -138,3 +138,4 @@ Se ainda restou dúvida, o [guia com os modelos de lava e seca que recomendamos]
 - [Como instalar lava e seca: checklist do local](/blog/como-instalar-lava-e-seca/)
 - [Como funciona uma lava e seca: Guia Completo e Soluções](/blog/como-funciona-uma-lava-e-seca/)
 - [Nossa seleção de lava e seca por faixa de uso](/)
+- [Lava e seca frontal: como escolher e instalar](/blog/melhor-lava-e-seca-frontal/)

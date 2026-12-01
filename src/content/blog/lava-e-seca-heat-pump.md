@@ -7,7 +7,7 @@ tags: ["lava e seca heat pump", "bomba de calor", "secagem por bomba de calor", 
 author: "Marcelo França"
 keywords: ["lava e seca heat pump", "bomba de calor", "secagem por bomba de calor", "economia de energia", "condensação", "eficiência energética"]
 image: "/images/blog/lava-e-seca-heat-pump.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Aquela cena clássica de domingo à noite: o edredom de casal não secou na máquina antiga, o varal improvisado na sala vira cenário de guerra e o sono chega antes da roupa. É esse cenário que leva muita gente a procurar uma lava e seca heat pump.
@@ -131,3 +131,4 @@ Ainda está escolhendo qual aparelho levar pra casa? Vale conferir o [ranking co
 - [Lava e seca de abertura superior: o que verificar](/blog/melhor-maquina-lava-e-seca-abertura-superior/)
 - [Lava e seca com IA: quais recursos comparar?](/blog/melhor-lava-e-seca-com-inteligencia-artificial/)
 - [As lava e seca mais bem avaliadas, lado a lado](/)
+- [Lava e seca 60 minutos: Guia Completo e Dicas Práticas](/blog/lava-e-seca-60-minutos/)

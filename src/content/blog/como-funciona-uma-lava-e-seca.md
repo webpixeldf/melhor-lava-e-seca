@@ -7,7 +7,7 @@ tags: ["como funciona uma lava e seca", "lavagem", "secagem", "condensação"]
 author: "Marcelo França"
 keywords: ["como funciona uma lava e seca", "lavagem", "secagem", "condensação", "Heat Pump", "centrifugação"]
 image: "/images/blog/como-funciona-uma-lava-e-seca.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Uma lava e seca funciona como uma máquina 2 em 1: ela lava a roupa como uma lavadora comum e, na sequência, seca o mesmo tambor, sem precisar transferir nada.

@@ -7,7 +7,7 @@ tags: ["lava e seca estraga roupa?", "roupa encolhe", "roupas delicadas", "tempe
 author: "Marcelo França"
 keywords: ["lava e seca estraga roupa?", "roupa encolhe", "roupas delicadas", "temperatura da secagem", "símbolos de lavagem", "secagem automática"]
 image: "/images/blog/lava-e-seca-estraga-roupa.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Parece que a máquina vai transformar sua camiseta favorita em pano de chão, mas na prática o problema quase nunca está no equipamento. A dúvida “lava e seca estraga roupa?” assombra todo mundo que está de olho nesse eletrodoméstico, e a resposta honesta é: depende muito mais de como você usa do que da máquina em si.
@@ -127,3 +127,4 @@ Ainda está escolhendo qual aparelho levar pra casa? Vale conferir o [ranking co
 - [Lava e seca de abertura superior: o que verificar](/blog/melhor-maquina-lava-e-seca-abertura-superior/)
 - [Lava e seca com IA: quais recursos comparar?](/blog/melhor-lava-e-seca-com-inteligencia-artificial/)
 - [Ranking das melhores lava e seca do mercado](/)
+- [Lava e seca encolhe roupa: Tudo o Que Você Precisa Saber](/blog/lava-e-seca-encolhe-roupa/)

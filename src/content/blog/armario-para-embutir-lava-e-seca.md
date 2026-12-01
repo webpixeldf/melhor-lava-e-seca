@@ -7,7 +7,7 @@ tags: ["armário para embutir lava e seca", "nicho", "marcenaria", "medidas"]
 author: "Marcelo França"
 keywords: ["armário para embutir lava e seca", "nicho", "marcenaria", "medidas", "ventilação", "lavanderia planejada"]
 image: "/images/blog/armario-para-embutir-lava-e-seca.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Parece simples: é só comprar a máquina lava e seca, medir o espaço e encaixar um armário em volta. Mas na prática, embutir esse eletrodoméstico exige planejamento que vai muito além da fita métrica.

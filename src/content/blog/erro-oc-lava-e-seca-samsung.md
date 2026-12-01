@@ -7,7 +7,7 @@ tags: ["erro oc lava e seca samsung", "código OC", "excesso de água", "sensor 
 author: "Marcelo França"
 keywords: ["erro oc lava e seca samsung", "código OC", "excesso de água", "sensor de nível", "transbordamento", "válvula de entrada"]
 image: "/images/blog/erro-oc-lava-e-seca-samsung.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 O erro OC na lava e seca Samsung é um problema de drenagem: a máquina para o ciclo porque a água não está saindo rápido o suficiente.

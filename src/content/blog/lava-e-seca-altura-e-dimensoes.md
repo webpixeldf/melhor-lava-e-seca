@@ -7,7 +7,7 @@ tags: ["lava e seca altura e dimensões", "largura", "profundidade", "altura"]
 author: "Marcelo França"
 keywords: ["lava e seca altura e dimensões", "largura", "profundidade", "altura", "espaço para instalação", "medidas da lava e seca"]
 image: "/images/blog/lava-e-seca-altura-e-dimensoes.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Muita gente acha que qualquer lava e seca serve em qualquer cantinho da casa. Basta medir a largura e a profundidade, empurrar pro lugar e pronto, mas não é bem assim que funciona.

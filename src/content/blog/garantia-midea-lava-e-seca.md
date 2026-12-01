@@ -7,7 +7,7 @@ tags: ["garantia midea lava e seca", "garantia de fábrica", "assistência Midea
 author: "Marcelo França"
 keywords: ["garantia midea lava e seca", "garantia de fábrica", "assistência Midea", "rede autorizada", "prazo de garantia", "garantia estendida"]
 image: "/images/blog/garantia-midea-lava-e-seca.webp"
-updated: "2026-12-01T14:27:15Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 A garantia Midea lava e seca cobre defeitos de fabricação por um período que varia conforme o modelo, mas o prazo padrão é de 12 meses. Se você está pesquisando antes de comprar ou já tem uma máquina em casa, vale entender exatamente o que está coberto, o que anula a garantia e como acionar o suporte sem dor de cabeça.
@@ -107,3 +107,5 @@ Antes de bater o martelo, vale passar pelo [comparativo com as lava e seca mais 
 - [Comparativo completo das lava e seca de 2026](/)
 
 Antes de decidir entre marcas, vale ler [marcas de lava e seca: como comparar sem generalizar](/blog/melhores-marca-de-lava-e-seca/).
+
+- [Amortecedor lava e seca Midea: Guia Prático e Dicas 2026](/blog/amortecedor-lava-e-seca-midea/)

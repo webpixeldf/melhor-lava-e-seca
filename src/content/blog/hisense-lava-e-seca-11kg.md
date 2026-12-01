@@ -7,7 +7,7 @@ tags: ["hisense lava e seca 11kg", "Hisense 11kg inverter", "programas Hisense",
 author: "Marcelo França"
 keywords: ["hisense lava e seca 11kg", "Hisense 11kg inverter", "programas Hisense", "capacidade", "consumo", "ficha técnica"]
 image: "/images/blog/hisense-lava-e-seca-11kg.webp"
-updated: "2026-12-01T15:00:00Z"
+updated: "2026-12-01T14:49:53Z"
 ---
 
 Será que uma lava e seca de 11kg dá conta de uma família grande sem virar um tormento? Essa é a dúvida que quase todo mundo tem antes de comprar, principalmente quando o espaço em casa é apertado e a máquina precisa substituir o varal.
@@ -132,3 +132,5 @@ Antes de bater o martelo, vale passar pelo [comparativo com as lava e seca mais 
 - [Comparativo completo das lava e seca de 2026](/)
 
 Antes de decidir entre marcas, vale ler [marcas de lava e seca: como comparar sem generalizar](/blog/melhores-marca-de-lava-e-seca/).
+
+- [Lava e seca LG direct drive: Guia Completo com Dicas 2026](/blog/lava-e-seca-lg-direct-drive/)
