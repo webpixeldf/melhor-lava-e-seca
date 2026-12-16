@@ -7,7 +7,7 @@ tags: ["como calibrar a lava e seca samsung", "calibrar a lava e seca samsung", 
 author: "Marcelo França"
 keywords: ["como calibrar a lava e seca samsung", "calibrar a lava e seca samsung", "painel da lava e seca", "programas de lavagem", "ciclo de secagem", "lavagem delicada"]
 image: "/images/blog/como-calibrar-a-lava-e-seca-samsung.webp"
-updated: "2026-12-01T14:49:53Z"
+updated: "2026-12-16T13:36:22Z"
 ---
 
 "Será que minha lava e seca Samsung está pesando errado?" Essa dúvida aparece quando a roupa sai mais úmida que o normal ou o ciclo termina antes da hora. Com o tempo, os sensores internos podem perder a referência de peso e de nível de água, e a máquina passa a decidir com base em dados errados.
@@ -111,6 +111,19 @@ Geralmente não. O suspeito mais comum é entupimento no compartimento ou press�
 O tempo varia de modelo para modelo, e o manual informa a duração esperada. Se o processo passar muito do tempo indicado com a porta travada, desligue e recomece com a máquina vazia.
 
 Para escolher um modelo com menos chance de dar esse tipo de problema, veja o [guia com os modelos de lava e seca que recomendamos](/).
+
+## A máquina treme: calibrar nem sempre resolve
+
+Muita gente procura "balancear" a lava e seca quando o tambor trepida na centrifugação. Nesse caso, a causa costuma estar fora da calibração. A própria Samsung lista cinco motivos principais: parafuso de transporte que não foi retirado, desnivelamento, mangueira de entrada ou de drenagem batendo no gabinete, excesso de carga e desbalanceamento do tambor.
+
+Antes de calibrar, confira nesta ordem:
+
+1. **Retire os parafusos de transporte.** Os modelos front load têm de 3 a 7 deles. Use a chave de boca do kit e gire no sentido anti-horário até o parafuso sair por completo.
+2. **Confira o nivelamento.** Todos os pés devem encostar no chão. Ajuste a altura dos pés e aperte as porcas ao final.
+3. **Veja as mangueiras.** A entrada e a drenagem precisam estar conectadas na parte de trás, sem bater no gabinete.
+4. **Distribua a carga.** Não ultrapasse 3/4 do tambor e espalhe as peças por todo o cesto.
+
+Se o tambor se mover para cima e para baixo, a Samsung orienta procurar a central de suporte, porque ele pode estar solto por dentro. Se a trepidação continuar depois dessas verificações, a assistência autorizada é o caminho seguro.
 
 ## Relacionados
 
